@@ -1,0 +1,38 @@
+{
+  "observedAt": "2026-12-05T09:00:00Z",
+  "residentCapacity": 8,
+  "protectedIds": ["saved-slot-1"],
+  "targets": [
+    { "id": "example-boss", "elements": ["Fire", "Earth"], "slots": 2, "requiredRoles": ["healer"] }
+  ],
+  "copies": [
+    { "id": "saved-slot-1", "reservation": "battle", "combatEligible": true,
+      "matchups": { "example-boss": { "role": "damage", "attack": "Example Water move", "outgoing": 2, "incoming": 1, "power": 120 } } },
+    { "id": "healer-1", "reservation": "spare", "combatEligible": true, "wishstarsPerDay": 270,
+      "matchups": { "example-boss": { "role": "healer", "attack": "Example heal and damage move", "outgoing": 1, "incoming": 0.5, "power": 90 } } },
+    { "id": "planter-1", "reservation": "spare", "abilities": { "Earth": 3, "Grass": 3, "Hauling": 3 }, "wishstarsPerDay": 120 },
+    { "id": "water-1", "reservation": "spare", "abilities": { "Water": 3, "Dark": 3 }, "wishstarsPerDay": 120 },
+    { "id": "star-1", "reservation": "spare", "family": "Celestis", "abilities": { "Leisure": 3 }, "wishstarsPerDay": 180 },
+    { "id": "spare-1", "reservation": "spare", "wishstarsPerDay": 270 },
+    { "id": "unknown-party-status", "wishstarsPerDay": 999 }
+  ],
+  "jobs": [
+    { "id": "bed-1/till", "start": 0, "end": 10, "abilities": { "Earth": 3 } },
+    { "id": "bed-1/sow", "start": 10, "end": 20, "abilities": { "Grass": 2 } },
+    { "id": "bed-1/water", "start": 20, "end": 30, "abilities": { "Water": 3 } },
+    { "id": "bed-1/harvest", "start": 35, "end": 40, "abilities": { "Dark": 3 } },
+    { "id": "warehouse/haul", "start": 40, "end": 50, "abilities": { "Hauling": 3 } },
+    { "id": "hammock/star", "start": 0, "end": 50, "family": "Celestis", "abilities": { "Leisure": 3 } }
+  ],
+  "seeds": [
+    { "id": "example-grape", "homeWarehouse": 978, "committed": 10,
+      "offer": { "available": true, "packSize": 10, "price": 120, "currency": "Home Coin", "stockPacks": 2 } },
+    { "id": "example-seasonal", "homeWarehouse": null }
+  ],
+  "jar": { "fill": 80, "capacity": 500, "hours": 24, "slots": 3 },
+  "evolutionPreviews": [
+    { "id": "example-planter-evolution", "copyId": "planter-1", "form": "Example evolved form",
+      "abilities": { "Earth": 3, "Grass": 3, "Hauling": 3, "Water": 3, "Dark": 3 },
+      "cost": { "example-material": 5 } }
+  ]
+}

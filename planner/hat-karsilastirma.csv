@@ -1,0 +1,15 @@
+﻿Seçenek,Satış HC/adet,Dönüşüm girdisi,Girdinin alternatif satış değeri,Ek HC/adet,Sabit kaynak birim tanımı,Kıt kaynak başına ek HC,Modelde tesis seviyesi veya vardiya hazır
+Coconut Cookie,3700,5 Coconut + 15 Premium Wheat,1880,1820,Coconut,364.0,koşullu
+Shredded Coconut,1470,5 Coconut,1100,370,Coconut,74.0,koşullu
+Coconut Oil,1580,5 Coconut,1100,480,Coconut,96.0,koşullu
+Coconut Cooler,1650,5 Coconut,1100,550,Coconut,110.0,yer/tarif veya vardiya kontrolü gerekiyor
+Premium Jello,5520,6 Petals + 1 Maple Sugar Chunk + 6 Deep Rock Spring Water,3340,2180,Deep Rock Spring Water,363.33,koşullu
+Grape Lemon Drink,2970,9 Grapes + 16 Lemon + 6 Deep Rock Spring Water,1993,977,Deep Rock Spring Water,162.83,yer/tarif veya vardiya kontrolü gerekiyor
+Walnut Milk,2270,6 Walnut + 6 Deep Rock Spring Water,1620,650,Deep Rock Spring Water,108.33,yer/tarif veya vardiya kontrolü gerekiyor
+Porcelain,2960,4 Quartz Ore + 6 Deep Rock Spring Water,2100,860,Deep Rock Spring Water,143.33,yer/tarif veya vardiya kontrolü gerekiyor
+Ginseng Water,2670,3 Ginseng + 6 Deep Rock Spring Water,1740,930,Deep Rock Spring Water,155.0,yer/tarif veya vardiya kontrolü gerekiyor
+Ginseng Porridge,2440,3 Ginseng + 36 Rice,1200,1240,Ginseng,413.33,koşullu
+Ginseng Powder,1160,3 Ginseng,840,320,Ginseng,106.67,yer/tarif veya vardiya kontrolü gerekiyor
+Advanced Lemon Incense,900,12 Lemon + 2 Aromathyst,304,596,Lemon,49.67,koşullu
+Sugarcane Juice,650,6 Sugarcane,486,164,Sugarcane,27.33,koşullu
+Pearl Necklace,3210,2 Pearl + 6 Palm Bark,1620,1590,Pearl,795.0,yer/tarif veya vardiya kontrolü gerekiyor

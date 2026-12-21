@@ -1,0 +1,353 @@
+{
+  "notes": [
+    "Partial set for comparison design, not an instruction to move or buy",
+    "Use the shared Build coordinate grid for all occupied sites; leave openPlots empty until measured",
+    "P3/P8 border Wells and all recipes/counts must be reconciled in game",
+    "Use the same comparison period and fill each evidence field only with reviewed proof",
+    "RV17 was verified separately at 17:28 Europe/Madrid; the mixed-time starting snapshot cannot rank a layout."
+  ],
+  "observedAt": "2026-12-05T14:57:49.947Z",
+  "hours": 4,
+  "basis": "live-measured",
+  "baseline": "mevcut-kismi",
+  "rvLevel": 17,
+  "rvEvidence": "screen",
+  "mapEvidence": "screen",
+  "observedOpenPlotNumbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "openPlots": [],
+  "ownedFacilities": {},
+  "facilityLimits": {},
+  "seedIds": [
+    "coconut-tree-seed",
+    "wheat-seed",
+    "magic-pumpkin-seed",
+    "memory-lanternfruit-seed"
+  ],
+  "reserves": {
+    "coconut-tree-seed": 1000,
+    "wheat-seed": 1000,
+    "magic-pumpkin-seed": 1000,
+    "memory-lanternfruit-seed": 1000
+  },
+  "opening": {},
+  "protectedIds": null,
+  "spareIds": null,
+  "prices": {
+    "coconut-cookie": {
+      "sell": true,
+      "unitHomeCoin": 3700,
+      "maxUnits": null
+    }
+  },
+  "scenarios": [
+    {
+      "id": "mevcut-kismi",
+      "footprints": [
+        {
+          "id": "well-north",
+          "type": "Well",
+          "plot": "8",
+          "facilityLevel": 4
+        },
+        {
+          "id": "well-mid",
+          "type": "Well",
+          "plot": "8",
+          "facilityLevel": 4
+        },
+        {
+          "id": "well-south",
+          "type": "Well",
+          "plot": "8",
+          "facilityLevel": 4
+        },
+        {
+          "id": "dryer-east",
+          "type": "Jukebox Dryer",
+          "plot": "4",
+          "facilityLevel": 6
+        },
+        {
+          "id": "cooker-west",
+          "type": "Claw Game Cooker",
+          "plot": "4",
+          "facilityLevel": 6
+        },
+        {
+          "id": "mill-east",
+          "type": "Carousel Mill",
+          "plot": "4",
+          "facilityLevel": 5
+        },
+        {
+          "id": "mine-p09",
+          "type": "Mine",
+          "plot": "9",
+          "facilityLevel": 5
+        }
+      ],
+      "lines": [
+        {
+          "station": "dryer-east",
+          "plot": "4",
+          "recipe": "Shredded Coconut",
+          "recipeTier": 6,
+          "inputs": {
+            "coconut": 5
+          },
+          "formulaBasis": "December 3 reference catalogue",
+          "cycleMinutes": null,
+          "firstDeliveryMinutes": null,
+          "delivered": {}
+        },
+        {
+          "station": "cooker-west",
+          "plot": "4",
+          "recipe": "Coconut Cookie",
+          "recipeTier": 6,
+          "minimumRecipeRV": 16,
+          "inputs": {
+            "shredded-coconut": 1,
+            "refined-flour": 1
+          },
+          "formulaBasis": "December 5 Warehouse item panel",
+          "cycleMinutes": null,
+          "firstDeliveryMinutes": null,
+          "delivered": {}
+        },
+        {
+          "station": "well-south",
+          "plot": "8",
+          "recipe": "Plain Fresh Water",
+          "cycleMinutes": null,
+          "firstDeliveryMinutes": null,
+          "delivered": {}
+        }
+      ],
+      "workerIds": null,
+      "oneTimeHomeCoin": 0,
+      "operatingHomeCoin": null,
+      "evidence": {},
+      "pendingChecks": [
+        "Reconcile all 16 full footprints and confirm the border ownership of the three Wells",
+        "Sample a complete common production window; these are dated starting observations"
+      ]
+    },
+    {
+      "id": "girdi-darbogazini-duzelt",
+      "footprints": [
+        {
+          "id": "well-north",
+          "type": "Well",
+          "plot": "8",
+          "facilityLevel": 4
+        },
+        {
+          "id": "well-mid",
+          "type": "Well",
+          "plot": "8",
+          "facilityLevel": 4
+        },
+        {
+          "id": "well-south",
+          "type": "Well",
+          "plot": "8",
+          "facilityLevel": 4
+        },
+        {
+          "id": "dryer-east",
+          "type": "Jukebox Dryer",
+          "plot": "4",
+          "facilityLevel": 6
+        },
+        {
+          "id": "cooker-west",
+          "type": "Claw Game Cooker",
+          "plot": "4",
+          "facilityLevel": 6
+        },
+        {
+          "id": "mill-east",
+          "type": "Carousel Mill",
+          "plot": "4",
+          "facilityLevel": 5
+        },
+        {
+          "id": "mine-p09",
+          "type": "Mine",
+          "plot": "9",
+          "facilityLevel": 5
+        }
+      ],
+      "lines": [
+        {
+          "station": "dryer-east",
+          "plot": "4",
+          "recipe": "Shredded Coconut",
+          "recipeTier": 6,
+          "inputs": {
+            "coconut": 5
+          },
+          "formulaBasis": "December 3 reference catalogue",
+          "cycleMinutes": null,
+          "firstDeliveryMinutes": null,
+          "delivered": {}
+        },
+        {
+          "station": "cooker-west",
+          "plot": "4",
+          "recipe": "Coconut Cookie",
+          "recipeTier": 6,
+          "minimumRecipeRV": 16,
+          "inputs": {
+            "shredded-coconut": 1,
+            "refined-flour": 1
+          },
+          "formulaBasis": "December 5 Warehouse item panel",
+          "cycleMinutes": null,
+          "firstDeliveryMinutes": null,
+          "delivered": {}
+        },
+        {
+          "station": "well-south",
+          "plot": "8",
+          "recipe": "Plain Fresh Water",
+          "cycleMinutes": null,
+          "firstDeliveryMinutes": null,
+          "delivered": {}
+        }
+      ],
+      "workerIds": null,
+      "oneTimeHomeCoin": 0,
+      "operatingHomeCoin": null,
+      "evidence": {},
+      "pendingChecks": [
+        "Reconcile all 16 full footprints and confirm the border ownership of the three Wells",
+        "Sample a complete common production window; these are dated starting observations",
+        "Measure the Shredded Coconut and Plain Fresh Water rate after the proposed recipe and hauling changes"
+      ]
+    },
+    {
+      "id": "ek-cooker-adayi",
+      "footprints": [
+        {
+          "id": "well-north",
+          "type": "Well",
+          "plot": "8",
+          "facilityLevel": 4
+        },
+        {
+          "id": "well-mid",
+          "type": "Well",
+          "plot": "8",
+          "facilityLevel": 4
+        },
+        {
+          "id": "well-south",
+          "type": "Well",
+          "plot": "8",
+          "facilityLevel": 4
+        },
+        {
+          "id": "dryer-east",
+          "type": "Jukebox Dryer",
+          "plot": "4",
+          "facilityLevel": 6
+        },
+        {
+          "id": "cooker-west",
+          "type": "Claw Game Cooker",
+          "plot": "4",
+          "facilityLevel": 6
+        },
+        {
+          "id": "mill-east",
+          "type": "Carousel Mill",
+          "plot": "4",
+          "facilityLevel": 5
+        },
+        {
+          "id": "mine-p09",
+          "type": "Mine",
+          "plot": "9",
+          "facilityLevel": 5
+        },
+        {
+          "id": "future-cooker",
+          "type": "Claw Game Cooker",
+          "plot": "11",
+          "facilityLevel": 6,
+          "minimumFacilityRV": 16
+        }
+      ],
+      "lines": [
+        {
+          "station": "dryer-east",
+          "plot": "4",
+          "recipe": "Shredded Coconut",
+          "recipeTier": 6,
+          "inputs": {
+            "coconut": 5
+          },
+          "formulaBasis": "December 3 reference catalogue",
+          "cycleMinutes": null,
+          "firstDeliveryMinutes": null,
+          "delivered": {}
+        },
+        {
+          "station": "cooker-west",
+          "plot": "4",
+          "recipe": "Coconut Cookie",
+          "recipeTier": 6,
+          "minimumRecipeRV": 16,
+          "inputs": {
+            "shredded-coconut": 1,
+            "refined-flour": 1
+          },
+          "formulaBasis": "December 5 Warehouse item panel",
+          "cycleMinutes": null,
+          "firstDeliveryMinutes": null,
+          "delivered": {}
+        },
+        {
+          "station": "well-south",
+          "plot": "8",
+          "recipe": "Plain Fresh Water",
+          "cycleMinutes": null,
+          "firstDeliveryMinutes": null,
+          "delivered": {}
+        }
+      ],
+      "workerIds": null,
+      "oneTimeHomeCoin": null,
+      "operatingHomeCoin": null,
+      "evidence": {},
+      "pendingChecks": [
+        "Reconcile all 16 full footprints and confirm the border ownership of the three Wells",
+        "Sample a complete common production window; these are dated starting observations",
+        "P11 is only a search area; verify fit, shop cap, purchase and sustainable input before adding the new line"
+      ],
+      "extraFacilities": {
+        "Claw Game Cooker": 1
+      }
+    }
+  ],
+  "rvObservedAt": "2026-12-05T16:28:23.0304168Z"
+}

@@ -1,0 +1,400 @@
+{
+  "basis": "reference-estimate",
+  "observedAt": "2026-12-03T11:30:00Z",
+  "hours": 4,
+  "baseline": "raw-sales",
+  "opening": {
+    "Coconut Seed": 1000,
+    "Wheat Seed": 1000
+  },
+  "reserves": {
+    "Coconut Seed": 1000,
+    "Wheat Seed": 1000
+  },
+  "prices": {
+    "Coconut": {
+      "sell": true,
+      "unitHomeCoin": 220,
+      "maxUnits": 1000
+    },
+    "Premium Wheat": {
+      "sell": true,
+      "unitHomeCoin": 52,
+      "maxUnits": 1000
+    },
+    "Shredded Coconut": {
+      "sell": true,
+      "unitHomeCoin": 1470,
+      "maxUnits": 1000
+    },
+    "Refined Flour": {
+      "sell": true,
+      "unitHomeCoin": 1260,
+      "maxUnits": 1000
+    },
+    "Coconut Cookie": {
+      "sell": true,
+      "unitHomeCoin": 3700,
+      "maxUnits": 1000
+    }
+  },
+  "buy": {
+    "Coconut Seed": {
+      "unitHomeCoin": 30,
+      "maxUnits": 50
+    },
+    "Wheat Seed": {
+      "unitHomeCoin": 5,
+      "maxUnits": 50
+    }
+  },
+  "scenarios": [
+    {
+      "id": "raw-sales",
+      "lines": [
+        {
+          "station": "coconut-1",
+          "plot": "5",
+          "recipe": "Coconut",
+          "cycleMinutes": 40,
+          "firstDeliveryMinutes": 40,
+          "inputs": {
+            "Coconut Seed": 1
+          },
+          "delivered": {
+            "Coconut": 5
+          }
+        },
+        {
+          "station": "coconut-2",
+          "plot": "5",
+          "recipe": "Coconut",
+          "cycleMinutes": 40,
+          "firstDeliveryMinutes": 40,
+          "inputs": {
+            "Coconut Seed": 1
+          },
+          "delivered": {
+            "Coconut": 5
+          }
+        },
+        {
+          "station": "coconut-3",
+          "plot": "5",
+          "recipe": "Coconut",
+          "cycleMinutes": 40,
+          "firstDeliveryMinutes": 40,
+          "inputs": {
+            "Coconut Seed": 1
+          },
+          "delivered": {
+            "Coconut": 5
+          }
+        },
+        {
+          "station": "coconut-4",
+          "plot": "5",
+          "recipe": "Coconut",
+          "cycleMinutes": 40,
+          "firstDeliveryMinutes": 40,
+          "inputs": {
+            "Coconut Seed": 1
+          },
+          "delivered": {
+            "Coconut": 5
+          }
+        },
+        {
+          "station": "wheat-1",
+          "plot": "2",
+          "recipe": "Premium Wheat",
+          "cycleMinutes": 40,
+          "firstDeliveryMinutes": 40,
+          "inputs": {
+            "Wheat Seed": 1
+          },
+          "delivered": {
+            "Premium Wheat": 15
+          }
+        },
+        {
+          "station": "wheat-2",
+          "plot": "2",
+          "recipe": "Premium Wheat",
+          "cycleMinutes": 40,
+          "firstDeliveryMinutes": 40,
+          "inputs": {
+            "Wheat Seed": 1
+          },
+          "delivered": {
+            "Premium Wheat": 15
+          }
+        }
+      ],
+      "availableWatts": {
+        "center": 40
+      },
+      "operatingHomeCoin": 0
+    },
+    {
+      "id": "cookie-and-surplus",
+      "lines": [
+        {
+          "station": "coconut-1",
+          "plot": "5",
+          "recipe": "Coconut",
+          "cycleMinutes": 40,
+          "firstDeliveryMinutes": 40,
+          "inputs": {
+            "Coconut Seed": 1
+          },
+          "delivered": {
+            "Coconut": 5
+          }
+        },
+        {
+          "station": "coconut-2",
+          "plot": "5",
+          "recipe": "Coconut",
+          "cycleMinutes": 40,
+          "firstDeliveryMinutes": 40,
+          "inputs": {
+            "Coconut Seed": 1
+          },
+          "delivered": {
+            "Coconut": 5
+          }
+        },
+        {
+          "station": "coconut-3",
+          "plot": "5",
+          "recipe": "Coconut",
+          "cycleMinutes": 40,
+          "firstDeliveryMinutes": 40,
+          "inputs": {
+            "Coconut Seed": 1
+          },
+          "delivered": {
+            "Coconut": 5
+          }
+        },
+        {
+          "station": "coconut-4",
+          "plot": "5",
+          "recipe": "Coconut",
+          "cycleMinutes": 40,
+          "firstDeliveryMinutes": 40,
+          "inputs": {
+            "Coconut Seed": 1
+          },
+          "delivered": {
+            "Coconut": 5
+          }
+        },
+        {
+          "station": "wheat-1",
+          "plot": "2",
+          "recipe": "Premium Wheat",
+          "cycleMinutes": 40,
+          "firstDeliveryMinutes": 40,
+          "inputs": {
+            "Wheat Seed": 1
+          },
+          "delivered": {
+            "Premium Wheat": 15
+          }
+        },
+        {
+          "station": "wheat-2",
+          "plot": "2",
+          "recipe": "Premium Wheat",
+          "cycleMinutes": 40,
+          "firstDeliveryMinutes": 40,
+          "inputs": {
+            "Wheat Seed": 1
+          },
+          "delivered": {
+            "Premium Wheat": 15
+          }
+        },
+        {
+          "station": "dryer",
+          "plot": "4",
+          "recipe": "Shredded Coconut",
+          "cycleMinutes": 10,
+          "firstDeliveryMinutes": 10,
+          "inputs": {
+            "Coconut": 5
+          },
+          "delivered": {
+            "Shredded Coconut": 1
+          }
+        },
+        {
+          "station": "mill",
+          "plot": "4",
+          "recipe": "Refined Flour",
+          "cycleMinutes": 20,
+          "firstDeliveryMinutes": 20,
+          "inputs": {
+            "Premium Wheat": 15
+          },
+          "delivered": {
+            "Refined Flour": 1
+          }
+        },
+        {
+          "station": "cooker",
+          "plot": "4",
+          "recipe": "Coconut Cookie",
+          "cycleMinutes": 20,
+          "firstDeliveryMinutes": 20,
+          "inputs": {
+            "Shredded Coconut": 1,
+            "Refined Flour": 1
+          },
+          "delivered": {
+            "Coconut Cookie": 1
+          },
+          "mode": "electric",
+          "circuit": "center",
+          "watts": 40
+        }
+      ],
+      "availableWatts": {
+        "center": 40
+      },
+      "operatingHomeCoin": 0
+    },
+    {
+      "id": "power-bottleneck",
+      "lines": [
+        {
+          "station": "coconut-1",
+          "plot": "5",
+          "recipe": "Coconut",
+          "cycleMinutes": 40,
+          "firstDeliveryMinutes": 40,
+          "inputs": {
+            "Coconut Seed": 1
+          },
+          "delivered": {
+            "Coconut": 5
+          }
+        },
+        {
+          "station": "coconut-2",
+          "plot": "5",
+          "recipe": "Coconut",
+          "cycleMinutes": 40,
+          "firstDeliveryMinutes": 40,
+          "inputs": {
+            "Coconut Seed": 1
+          },
+          "delivered": {
+            "Coconut": 5
+          }
+        },
+        {
+          "station": "coconut-3",
+          "plot": "5",
+          "recipe": "Coconut",
+          "cycleMinutes": 40,
+          "firstDeliveryMinutes": 40,
+          "inputs": {
+            "Coconut Seed": 1
+          },
+          "delivered": {
+            "Coconut": 5
+          }
+        },
+        {
+          "station": "coconut-4",
+          "plot": "5",
+          "recipe": "Coconut",
+          "cycleMinutes": 40,
+          "firstDeliveryMinutes": 40,
+          "inputs": {
+            "Coconut Seed": 1
+          },
+          "delivered": {
+            "Coconut": 5
+          }
+        },
+        {
+          "station": "wheat-1",
+          "plot": "2",
+          "recipe": "Premium Wheat",
+          "cycleMinutes": 40,
+          "firstDeliveryMinutes": 40,
+          "inputs": {
+            "Wheat Seed": 1
+          },
+          "delivered": {
+            "Premium Wheat": 15
+          }
+        },
+        {
+          "station": "wheat-2",
+          "plot": "2",
+          "recipe": "Premium Wheat",
+          "cycleMinutes": 40,
+          "firstDeliveryMinutes": 40,
+          "inputs": {
+            "Wheat Seed": 1
+          },
+          "delivered": {
+            "Premium Wheat": 15
+          }
+        },
+        {
+          "station": "dryer",
+          "plot": "4",
+          "recipe": "Shredded Coconut",
+          "cycleMinutes": 10,
+          "firstDeliveryMinutes": 10,
+          "inputs": {
+            "Coconut": 5
+          },
+          "delivered": {
+            "Shredded Coconut": 1
+          }
+        },
+        {
+          "station": "mill",
+          "plot": "4",
+          "recipe": "Refined Flour",
+          "cycleMinutes": 20,
+          "firstDeliveryMinutes": 20,
+          "inputs": {
+            "Premium Wheat": 15
+          },
+          "delivered": {
+            "Refined Flour": 1
+          }
+        },
+        {
+          "station": "cooker",
+          "plot": "4",
+          "recipe": "Coconut Cookie",
+          "cycleMinutes": 20,
+          "firstDeliveryMinutes": 20,
+          "inputs": {
+            "Shredded Coconut": 1,
+            "Refined Flour": 1
+          },
+          "delivered": {
+            "Coconut Cookie": 1
+          },
+          "mode": "electric",
+          "circuit": "center",
+          "watts": 40
+        }
+      ],
+      "availableWatts": {
+        "center": 20
+      },
+      "operatingHomeCoin": 0
+    }
+  ]
+}
