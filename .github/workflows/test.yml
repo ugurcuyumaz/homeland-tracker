@@ -11,4 +11,4 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - run: node --test planner/*.test.mjs tracker/*.test.mjs veri/*.test.mjs
+      - run: node --test planner/*.test.mjs tracker/*.test.mjs db/*.test.mjs

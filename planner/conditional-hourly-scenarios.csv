@@ -1,0 +1,23 @@
+﻿Scenario,Product,Units/hour (conditional),Unit sale HC,Sale HC/hour (conditional),Extra HC/unit vs selling the input,Conversion contribution HC/hour (before running costs)
+Base continuous flow to measure,Coconut Cookie,7.5,3700,27750.0,1820,13650.0
+Base continuous flow to measure,Premium Jello,2.0,5520,11040.0,2180,4360.0
+Base continuous flow to measure,Ginseng Porridge,3.0,2440,7320.0,1240,3720.0
+Base continuous flow to measure,Sugarcane Juice,1.5,650,975.0,164,246.0
+Base continuous flow to measure,TOPLAM,,,47085.0,,21976.0
+One Premium Wheat bed short,Coconut Cookie,6.0,3700,22200.0,1820,10920.0
+One Premium Wheat bed short,Coconut Oil,1.5,1580,2370.0,480,720.0
+One Premium Wheat bed short,Premium Jello,2.0,5520,11040.0,2180,4360.0
+One Premium Wheat bed short,Ginseng Porridge,3.0,2440,7320.0,1240,3720.0
+One Premium Wheat bed short,Sugarcane Juice,1.5,650,975.0,164,246.0
+One Premium Wheat bed short,TOPLAM,,,43905.0,,19966.0
+One Quick Lemon tree added,Coconut Cookie,7.5,3700,27750.0,1820,13650.0
+One Quick Lemon tree added,Premium Jello,2.0,5520,11040.0,2180,4360.0
+One Quick Lemon tree added,Ginseng Porridge,3.0,2440,7320.0,1240,3720.0
+One Quick Lemon tree added,Advanced Lemon Incense,5.25,900,4725.0,596,3129.0
+One Quick Lemon tree added,Sugarcane Juice,1.5,650,975.0,164,246.0
+One Quick Lemon tree added,TOPLAM,,,51810.0,,25105.0
+24 spare Petals moved over 6 hours,Coconut Cookie,7.5,3700,27750.0,1820,13650.0
+24 spare Petals moved over 6 hours,Premium Jello,2.667,5520,14720.0,2180,5813.333
+24 spare Petals moved over 6 hours,Ginseng Porridge,3.0,2440,7320.0,1240,3720.0
+24 spare Petals moved over 6 hours,Sugarcane Juice,1.5,650,975.0,164,246.0
+24 spare Petals moved over 6 hours,TOPLAM,,,50765.0,,23429.333

@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { htmlLines, decode, parseQuest, parseSkills, parseRecommendedTeams, parseRegionProgression, slugLinks } from './metabot-parse.mjs';
-import { load, weaknessTable, counters, questsMatching, findAniimo, aniimoText } from './ara.mjs';
+import { load, weaknessTable, counters, questsMatching, findAniimo, aniimoText } from './search.mjs';
 import { questGuide, encyclopedia, bossGuide, regionGuide } from './build-guides.mjs';
 import { readFileSync } from 'node:fs';
 
@@ -70,10 +70,10 @@ test('parseRegionProgression reads the region table and conditional spawns', () 
 
 // The committed database: catches a crawl or parser change that silently loses data.
 const creatures = load('aniimo');
-const quests = load('gorevler');
-const bosses = load('bosslar');
-const teams = load('takimlar');
-const regions = load('bolgeler');
+const quests = load('quests');
+const bosses = load('bosses');
+const teams = load('teams');
+const regions = load('regions');
 
 test('database covers every Aniimo, quest, boss and region', () => {
   assert.ok(creatures.length >= 140, `${creatures.length} Aniimo`);
@@ -120,14 +120,14 @@ test('search helpers find Aniimo, quests and counters', () => {
 });
 
 test('generated guides list every quest, Aniimo and boss and match the committed files', () => {
-  const read = (n) => readFileSync(new URL(`../rehber/${n}`, import.meta.url), 'utf8');
+  const read = (n) => readFileSync(new URL(`../guides/${n}`, import.meta.url), 'utf8');
   const meta = (n) => JSON.parse(readFileSync(new URL(`./data/${n}.json`, import.meta.url), 'utf8'));
-  const g = questGuide(meta('gorevler'), regions.regions);
+  const g = questGuide(meta('quests'), regions.regions);
   for (const q of quests) assert.ok(g.includes(q.name), q.name);
-  assert.equal(g, read('GOREVLER.md'));
+  assert.equal(g, read('QUESTS.md'));
   const e = encyclopedia(meta('aniimo'));
   for (const c of creatures) assert.ok(e.includes(`## ${c.name}\n`), c.name);
-  assert.equal(e, read('ANIIMO_ANSIKLOPEDI.md'));
-  assert.equal(bossGuide(meta('bosslar')), read('BOSSLAR.md'));
-  assert.equal(regionGuide(meta('bolgeler')), read('BOLGELER.md'));
+  assert.equal(e, read('ANIIMO_ENCYCLOPEDIA.md'));
+  assert.equal(bossGuide(meta('bosses')), read('BOSSES.md'));
+  assert.equal(regionGuide(meta('regions')), read('REGIONS.md'));
 });

@@ -26,7 +26,7 @@ These are planning values from published game data. Confirm the named formula an
 
 Use the in-game formula if a source differs. Static recipe listings still group the seasonal crops under Level 5. The November 5 patch notes describe live eligibility from Level 1 when the formula is available. Read the actual temperature at each border bed where utilities overlap. Keep Woodland recipes and their workers as separate inputs to the RV timber plan. [Official November 5 patch](https://store.steampowered.com/news/app/4126040/view/1848664643339992) · [Static Magic Pumpkin recipe](https://aniimo.gg/homeland/recipe/magic-pumpkin/) · [Level 6 game data](https://aniimo.gg/homeland/object/farmland-level-6/) · [Farmland climates and module gates](https://aniimotools.dev/systems/homeland/stations/farmland/)
 
-Use the latest dated audit for Warehouse counts. Reserve finished orders and downstream inputs before increasing crops. Keep seasonal beds when their **harvest or mutation** goal still needs cycles, even if the ordinary crop balance is high. For regular crops, keep the smallest run that covers the next review. [Farm audit index](../audits/INDEX.md) · [Plan the beds from demand](SIFIRDAN_KURULUM.md#4-üretim-zinciri)
+Use the latest dated audit for Warehouse counts. Reserve finished orders and downstream inputs before increasing crops. Keep seasonal beds when their **harvest or mutation** goal still needs cycles, even if the ordinary crop balance is high. For regular crops, keep the smallest run that covers the next review. [Farm audit index](../audits/INDEX.md) · [Plan the beds from demand](SETUP_FROM_SCRATCH.md#4-production-chain)
 
 ## Fund the seasonal beds
 
@@ -39,7 +39,7 @@ The current Home Season is **Starfrost Ode** (December 10, 2026 to January 20/21
 
 Seed budget at the 200-a-day cap: 200 seeds = 800 Frostbell, which is the full daily task income. At a 40-minute planting interval one bed uses 36 seeds a day, so the cap feeds about **5 seasonal beds**. Use the measured time between plantings, which includes worker wait and storage delays. Event goods are never sold; they go to Joy Points.
 
-[Season guide with seed pricing and event panels](https://aniimotools.dev/systems/homeland/home-season/) · [December 10 update notes](https://wikily.gg/aniimo/patches/season-2-echoes-of-the-singing-sea-part-i-december-10-update-notice) · [Climate and placement rules](../planner/kaynaklar/HOMELAND-IKLIM-VE-YERLESIM.md)
+[Season guide with seed pricing and event panels](https://aniimotools.dev/systems/homeland/home-season/) · [December 10 update notes](https://wikily.gg/aniimo/patches/season-2-echoes-of-the-singing-sea-part-i-december-10-update-notice) · [Climate and placement rules](../planner/sources/HOMELAND-CLIMATE-AND-LAYOUT.md)
 
 ## Handle mutations and workers
 

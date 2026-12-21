@@ -1,5 +1,5 @@
-// Crawl MetaBot.GG's Aniimo database into veri/data/*.json.
-//   node veri/crawl.mjs [--cache DIR] [--offline]
+// Crawl MetaBot.GG's Aniimo database into db/data/*.json.
+//   node db/crawl.mjs [--cache DIR] [--offline]
 // Pages are cached in DIR (default .cache/metabot) so a rerun only fetches new pages; --offline
 // parses the cache without any network access. Requests are spaced 1.1 s apart, under the site's
 // published limit of about 60 per minute. MetaBot.GG asks for a link to each page its data came
@@ -87,9 +87,9 @@ for (;;) {
 creatures = await crawlSection('creatures', slugs, parseCreature);
 write('aniimo', creatures.sort((x, y) => (x.number || '999').localeCompare(y.number || '999') || x.name.localeCompare(y.name)), meta('creatures'));
 const quests = await crawlSection('quests', slugLinks(index.quests, 'quests'), parseQuest);
-write('gorevler', quests, meta('quests'));
-write('bosslar', await crawlSection('bosses', slugLinks(index.bosses, 'bosses'), parseBoss), meta('bosses'));
+write('quests', quests, meta('quests'));
+write('bosses', await crawlSection('bosses', slugLinks(index.bosses, 'bosses'), parseBoss), meta('bosses'));
 const progression = await page('/en/aniimo/regions/progression');
-if (progression) write('bolgeler', parseRegionProgression(progression), meta('regions/progression'));
-write('takimlar', { recommended: parseRecommendedTeams(index.teams), tierList: parseTierList(index['tier-list']) }, meta('teams'));
+if (progression) write('regions', parseRegionProgression(progression), meta('regions/progression'));
+write('teams', { recommended: parseRecommendedTeams(index.teams), tierList: parseTierList(index['tier-list']) }, meta('teams'));
 console.log(`done: ${outDir}`);
