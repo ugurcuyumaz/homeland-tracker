@@ -1,0 +1,36 @@
+{
+  "note": "Example roster. One entry per owned copy. location: team, farm, homebuilding, warehouse or storage. jobs: levels read from the copy's Homeland screen (species defaults are used when left out). wishstarsPerDay: the rate the copy shows as a resident. locked: never move or release.",
+  "aniimo": [
+    { "id": "a1", "species": "Stellarys", "level": 50, "cp": 1450, "location": "team" },
+    { "id": "a2", "species": "Ekrim", "level": 48, "cp": 1320, "location": "team" },
+    { "id": "a3", "species": "Glacy", "level": 45, "cp": 1100, "location": "team" },
+    { "id": "a4", "species": "Somniwing", "level": 46, "cp": 1200, "location": "warehouse" },
+    { "id": "a5", "species": "Irisalis", "form": "Prismana Form", "level": 40, "cp": 1250, "location": "warehouse" },
+    { "id": "a6", "species": "Shrubclaw", "level": 30, "cp": 700, "location": "farm", "jobs": { "Earth": 3, "Grass": 2, "Hauling": 3 } },
+    { "id": "a7", "species": "Leafy", "level": 28, "cp": 650, "location": "farm", "jobs": { "Grass": 3, "Water": 2, "Hauling": 3 } },
+    { "id": "a8", "species": "Glacy", "level": 20, "cp": 500, "location": "farm", "jobs": { "Water": 3, "Ice": 2, "Hauling": 3 } },
+    { "id": "a9", "species": "Emberpup", "level": 12, "cp": 300, "location": "farm" },
+    { "id": "a10", "species": "Helion", "level": 35, "cp": 900, "location": "warehouse" },
+    { "id": "a11", "species": "Celestis", "level": 10, "cp": 250, "location": "storage", "wishstarsPerDay": 270 },
+    { "id": "a12", "species": "Celestis", "level": 8, "cp": 200, "location": "storage", "wishstarsPerDay": 270 },
+    { "id": "a13", "species": "Celestis", "level": 5, "cp": 150, "location": "storage" },
+    { "id": "a14", "species": "Nimbi", "level": 9, "cp": 210, "location": "storage", "wishstarsPerDay": 270 },
+    { "id": "a15", "species": "Gracewing", "level": 40, "cp": 1150, "location": "warehouse" },
+    { "id": "a16", "species": "Jabster", "level": 44, "cp": 1300, "location": "warehouse" }
+  ],
+  "teams": { "count": 2, "keep": [] },
+  "farm": {
+    "jobs": [
+      { "facility": "Heat Furnace", "ability": "Fire", "level": 1 },
+      { "facility": "Cooling Unit", "ability": "Ice", "level": 1 },
+      { "facility": "Farmland", "ability": "Grass", "level": 2 },
+      { "facility": "Farmland", "ability": "Earth", "level": 2 },
+      { "facility": "Well", "ability": "Water", "level": 2 },
+      { "facility": "Storage Unit", "ability": "Hauling", "level": 2 }
+    ]
+  },
+  "homebuilding": { "slots": 6, "jarCapacity": 1620, "collectEveryHours": 24 },
+  "activeQuests": ["Barren Beach", "A Dispute Among Tressixes"],
+  "keepPerSpecies": 1,
+  "warehouseCapacity": 30
+}
