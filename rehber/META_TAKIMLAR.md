@@ -20,6 +20,8 @@ Roller: DPS hasar verir, Break düşmanın kırılma göstergesini düşürür, 
 
 ## Takımlar
 
+Her Aniimo'nun kendi önerilen takımı [ANIIMO_ANSIKLOPEDI.md](ANIIMO_ANSIKLOPEDI.md), oyunun element takımları ve hesaplı kademe listesi [TAKIMLAR_VE_KADEMELER.md](TAKIMLAR_VE_KADEMELER.md), boss başına karşı takım [BOSSLAR.md](BOSSLAR.md) içinde.
+
 | Amaç | Takım | Neden |
 | --- | --- | --- |
 | Erken oyun | Helion, Celestis, Hummin, Flutternym | Yakın ve uzak hasar, Break ve iyileştirme dengeli |

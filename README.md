@@ -7,7 +7,7 @@ This project is a fan-made tracker and calculator. It is not affiliated with or 
 ## Getting started
 
 1. Install [Node.js 24](https://nodejs.org/) and download this repository (Code → Download ZIP, or `git clone`).
-2. Open a terminal in the folder and run `node --test planner/*.test.mjs tracker/*.test.mjs` to check that everything works.
+2. Open a terminal in the folder and run `node --test planner/*.test.mjs tracker/*.test.mjs veri/*.test.mjs` to check that everything works.
 3. Read the [guide index](rehber/README.md). For a new or rebuilt Homeland, start with [SIFIRDAN_KURULUM.md](rehber/SIFIRDAN_KURULUM.md).
 4. Copy `planner/farm-layout-example.json`, put in your own plots, bed counts and measured footprints, and run `node planner/farm-layout.mjs YOUR-FILE.json --svg map.svg`.
 5. Place everything yourself in game. The tools only plan and check; they never press keys or click in the game.
@@ -19,8 +19,24 @@ This project is a fan-made tracker and calculator. It is not affiliated with or 
 | `tracker/` | Node.js command-line tracker: roster, stock, upgrade and facility records in SQLite, plus the companion briefing, farm scenario and before/after verification tools |
 | `planner/` | Homeland planners: worker staffing (`facility-staffing.mjs`), evolution lookup (`aniimo-evolutions.mjs`), production comparison (`production-review.mjs`), layout review (`layout-review.mjs`) and Homeland planning (`plan-homeland.mjs`), with example inputs |
 | `planner/kaynaklar/` | Reference tables of forms, abilities and evolutions (CSV) and Homeland climate notes |
-| `rehber/` | Guides for Farmland and farm staffing |
+| `rehber/` | Turkish guides: every quest step by step, an encyclopedia of all Aniimo, teams and tier lists, bosses, regions and conditional spawns, daily and endgame checklists, Homeland set-up, Farmland and farm staffing |
+| `veri/` | Aniimo database (`data/*.json`: Aniimo, quests, bosses, teams, regions) crawled from [MetaBot.GG](https://metabot.gg/en/aniimo), the crawler, the guide generator and a search tool |
 | `audits/` | The production catalog (263 recipes) used by the planners |
+
+## Aniimo database and search
+
+```powershell
+node veri/ara.mjs aniimo Stellarys        # stats, skills, where to find, evolution, teams
+node veri/ara.mjs gorev "barren beach"    # quest steps
+node veri/ara.mjs boss blazen             # boss location, weakness, counters
+node veri/ara.mjs bolge "Nimbus Fields"   # Aniimo, conditional spawns and bosses in a region
+node veri/ara.mjs takim Fire              # game-recommended team (or a role: DPS, Breaker, ...)
+node veri/ara.mjs karsi Fire              # best Aniimo to bring against an element
+node veri/crawl.mjs                       # refresh the database after a game update (about 7 minutes)
+node veri/build-guides.mjs                # regenerate the guides in rehber/
+```
+
+The data comes from [MetaBot.GG](https://metabot.gg/en/aniimo), which allows reuse with a link to the source page; every record keeps its `source` URL and the guides link to it. The crawler waits 1.1 s between requests to stay under the site's limit of about 60 per minute. On Node 22 behind a proxy, set `NODE_USE_ENV_PROXY=1`.
 
 Contributions are welcome: open an issue or a pull request with corrections to the reference data, new planner features or guide improvements.
 
