@@ -4,6 +4,14 @@ An unofficial, community toolkit for players of the creature-collecting game **A
 
 This project is a fan-made tracker and calculator. It is not affiliated with or endorsed by the game's publisher. It does not modify, automate or send input to the game: the player makes every in-game action with the game's normal controls, and the tools only read screenshots and the data you enter. See the [Aniimo Derivative Works Guidelines](https://www.aniimo.com/aniimo-derivative-works-guidelines).
 
+## Getting started
+
+1. Install [Node.js 24](https://nodejs.org/) and download this repository (Code → Download ZIP, or `git clone`).
+2. Open a terminal in the folder and run `node --test planner/*.test.mjs tracker/*.test.mjs` to check that everything works.
+3. Read the [guide index](rehber/README.md). For a new or rebuilt Homeland, start with [SIFIRDAN_KURULUM.md](rehber/SIFIRDAN_KURULUM.md).
+4. Copy `planner/farm-layout-example.json`, put in your own plots, bed counts and measured footprints, and run `node planner/farm-layout.mjs YOUR-FILE.json --svg map.svg`.
+5. Place everything yourself in game. The tools only plan and check; they never press keys or click in the game.
+
 ## What's inside
 
 | Folder | Contents |

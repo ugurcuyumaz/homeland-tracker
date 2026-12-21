@@ -1,12 +1,12 @@
 # Aniimo farm staffing and Wishstars
 
-Use the latest dated audit for resident totals, Wishstar rates and food runway. The 31-worker South Harvest roster is a layout scenario for comparing roles. Use live stage timings to determine the smallest crew this farm can sustain. [Farm audit index](../audits/INDEX.md)
+Use the latest dated audit for resident totals, Wishstar rates and food runway. Use live stage timings to determine the smallest crew this farm can sustain. [Farm audit index](../audits/INDEX.md)
 
 ## Set the production floor
 
 For the period until the next review, write down the required quantities and deadlines for seasonal crops and claims, the RV upgrade, funded daily orders, and worker food. Use verified stock and unhauled output separately. Hold a small reserve of regularly requested products and rotate optional recipes only for a funded batch or current quest. A producer already ahead of its stock target can wait for a later rotation. Prioritize the southern mutation beds and keep the required water, light, temperature, power and pickup capacity running.
 
-From a stationary character, open each priority facility's panel and read it. Use **5 → Aniimo Management** to collect exact forms, ability levels, personality, current tasks, zone counts and appearance tags. Use **8 → Home Warehouse** to reconcile how much actually reaches storage. Open the corresponding collection skills listed in [AGENTS.md](../AGENTS.md). Confirm saved battle roster and Explore reservations for individual copies before considering either zone. Special and unclear copies stay protected from release.
+From a stationary character, open each priority facility's panel and read it. Use **5 → Aniimo Management** to collect exact forms, ability levels, personality, current tasks, zone counts and appearance tags. Use **8 → Home Warehouse** to reconcile how much actually reaches storage. Confirm saved battle roster and Explore reservations for individual copies before considering either zone. Special and unclear copies stay protected from release.
 
 Record seed-to-seed intervals for seed budgeting and Warehouse deliveries for throughput. Read the crop's actual finished stage so the roster covers Grass collecting or Dark reaping as applicable. Use the [Farmland guide](FARMLAND_GUIDE.md) for climate gates, seed budgets, and mutation stops.
 
@@ -17,7 +17,7 @@ Record seed-to-seed intervals for seed budgeting and Warehouse deliveries for th
 3. **Compare one funded E-mode option at a time.** For an eligible recipe, compare units reaching Warehouse per hour in Manual versus E-mode, the change in grid demand and supply percentage, and whether a worker is actually freed. Include the generator worker in the crew count. Favor a processor that removes a recurring simultaneous job within the existing power budget. Keep fast manual Wells or processors where electricity would miss the target or slow the rest of the grid. Avoid spending watts on a full output bin or a recipe without ingredients. [Official E-mode controls](https://aniimo.com/newslist/detail/100145)
 4. **Test one fewer worker.** Start from the current verified crew and test a candidate swap or reduction one copy at a time when the user authorizes changes. Compare against the same active recipes, stock targets and settings. Confirm at least one full cycle of each affected priority line, including the busy overlap of watering or harvest and hauling. Check Warehouse receipts, food runway, power supply and local output bins. A full bin without a corresponding Warehouse increase is a hauling lead. Keep the smaller crew only if all floors still hold. Restore the previous staffing if a required stage misses its production floor. Recommend only a provisional minimum until the needed cycles have been measured.
 
-Use one table in the Sol handoff. Each row should give **facility/stage, target units and deadline, current copy, proposed copy or E-mode, concurrent duties, measured throughput, reservation check, and keep/move result**. Report current slots, tested slots, first failure at the next reduction, and available slots for Homebuilding.
+Keep the result in one table. Each row should give **facility/stage, target units and deadline, current copy, proposed copy or E-mode, concurrent duties, measured throughput, reservation check, and keep/move result**. Report current slots, tested slots, first failure at the next reduction, and available slots for Homebuilding.
 
 ## Worker shortlist
 

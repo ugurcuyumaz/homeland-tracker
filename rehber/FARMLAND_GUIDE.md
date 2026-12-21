@@ -15,7 +15,9 @@ These are planning values from published game data. Confirm the named formula an
 
 | Crop or formula | Base output and growth | Rule for the plan |
 | --- | --- | --- |
-| Magic Pumpkin or Memory Lanternfruit | 8 each in 40 min | **Light required**, with its Formula Note and the season open. The November 5 patch allows available Season Recipes on Level 1 facilities. Keep the already owned Level 6 beds if suitable, and verify their larger buffer. |
+| Sorghum / Premium Potato / Quick Agave | 10 / 6 / 10 in 30 min | Farmland **Lv8** (RV21). Sorghum needs **light**, Agave needs **Scorching (+2)** and Ecological Module Lv9. The best Farmland earners per bed-hour. |
+| Cranberry / Agave / Quick Strawberry | 7 / 6 / 26 in 40 min | Farmland **Lv7** (RV16). Cranberry needs **Freeze (−2)**, Agave **Scorching (+2)**, Strawberry **Cool (−1)** and Ecological Module Lv7. |
+| Seasonal crops (Frostpine, Baby Ginger) | 8 in 40 min | See the season section below. Event crops follow the season's own seed shop. |
 | Grapes / Lavender | 9 / 7 in 40 min | **Light required**. Give limited light to seasonal targets first, then confirmed stock or mutation gaps. |
 | Rose / Strawberry / Ginseng | 8 / 8 / 3 in 40 min | Prefer **Cool (−1)**. If a slower cycle meets the target, compare against the cost of using an Ice worker. |
 | Sugarcane | 6 in 40 min | Prefers **Scorching (+2)**. Start extra beds only if the stocked Sugarcane and Rock Candy cannot fund the chosen recipes. |
@@ -24,21 +26,20 @@ These are planning values from published game data. Confirm the named formula an
 
 Use the in-game formula if a source differs. Static recipe listings still group the seasonal crops under Level 5. The November 5 patch notes describe live eligibility from Level 1 when the formula is available. Read the actual temperature at each border bed where utilities overlap. Keep Woodland recipes and their workers as separate inputs to the RV timber plan. [Official November 5 patch](https://store.steampowered.com/news/app/4126040/view/1848664643339992) · [Static Magic Pumpkin recipe](https://aniimo.gg/homeland/recipe/magic-pumpkin/) · [Level 6 game data](https://aniimo.gg/homeland/object/farmland-level-6/) · [Farmland climates and module gates](https://aniimotools.dev/systems/homeland/stations/farmland/)
 
-Use the latest dated audit for Warehouse counts. Reserve finished orders and downstream inputs before increasing crops. Keep seasonal beds when their **harvest or mutation** goal still needs cycles, even if the ordinary crop balance is high. For regular crops, keep the smallest run that covers the next review. [Farm audit index](../audits/INDEX.md)
+Use the latest dated audit for Warehouse counts. Reserve finished orders and downstream inputs before increasing crops. Keep seasonal beds when their **harvest or mutation** goal still needs cycles, even if the ordinary crop balance is high. For regular crops, keep the smallest run that covers the next review. [Farm audit index](../audits/INDEX.md) · [Plan the beds from demand](SIFIRDAN_KURULUM.md#4-üretim-zinciri)
 
 ## Fund the seasonal beds
 
-The official EU **Magical Wonder Night** end is **December 10, 2026 at 03:59 UTC / 04:59 Madrid**. The November 12 update changed the opening times for phases two and three. In the live event panel read separate tasks, season orders, mutation progress, Whimsy or Gathering goals, exact balances and deadlines. Refresh the price and shop limits before using Beans for seeds. [Official season notice](https://www.aniimo.com/newslist/detail/100244) · [November 12 update](https://www.aniimo.com/newslist/detail/100298) · [Season guide with seed pricing and event panels](https://aniimotools.dev/systems/homeland/home-season/)
+The current Home Season is **Starfrost Ode** (December 10, 2026 to January 20/21, 2027). Magical Wonder Night ended on December 10. Read the live event panel for tasks, orders, mutation progress and exact deadlines.
 
-Use current seeds by crop first. Convert only the remainder of spendable Beans at the live price, after reserving the Beans committed to rewards and other seed types. At four Beans per seed, steady-state examples for a full day are:
+- Four daily tasks pay **800 Frostbell**: three Home orders, one Co-op sale, one Park visit and one friend's land. Tasks reset at 04:00 server time.
+- **Frostpine** (Woodland, needs light; 80% speed without a Sunlamp) and **Baby Ginger** (Farmland Lv1, needs Warm +1 from a Heat Furnace) seeds cost **4 Frostbell** each, up to **200 seeds a day**. Each seed gives 8 crops in 40 minutes.
+- Joy Points: Pine Needle Ginger Candy, Pine Needle Ginger Tea and Pine Needle Wreath 20 · Cedarwood Incense 10 · Pine Needle Dye, Ginger Dye and Gingerbread Base 8 · Gingerbread Man Stocking 4.
+- Pine Needle Dye = 8 Frostpine + 17 Plain Fresh Water (Carousel Mill Lv1). Gingerbread Man Stocking = Pine Needle Dye + Ginger Dye + Cotton Fabric (Joy Wheel Loom). Keep one Well on Plain Fresh Water while the event runs.
 
-| Seasonal beds | At a 40 min planting interval | At a 30 min planting interval |
-| --- | ---: | ---: |
-| 3 Pumpkin + 3 Lanternfruit | 216 seeds / 864 Beans | 288 seeds / 1,152 Beans |
-| 4 + 4 | 288 seeds / 1,152 Beans | 384 seeds / 1,536 Beans |
-| 6 + 6 | 432 seeds / 1,728 Beans | 576 seeds / 2,304 Beans |
+Seed budget at the 200-a-day cap: 200 seeds = 800 Frostbell, which is the full daily task income. At a 40-minute planting interval one bed uses 36 seeds a day, so the cap feeds about **5 seasonal beds**. Use the measured time between plantings, which includes worker wait and storage delays. Event goods are never sold; they go to Joy Points.
 
-The 40-minute value is published **base growth**. The 30-minute column is a sensitivity example. Use the measured time between plantings, which includes worker wait and storage delays and can get shorter with watering. Count seeds that go in at the start of a review window and account for beds already growing. Split the bed count according to each crop's seed stock and target. Trial the smallest funded group on the south side, then add a row only if confirmed goals, light, hauling and seed budget support it. If many beds become ready together, compare staggered batches during an authorized trial to reduce peak worker demand.
+[Season guide with seed pricing and event panels](https://aniimotools.dev/systems/homeland/home-season/) · [December 10 update notes](https://wikily.gg/aniimo/patches/season-2-echoes-of-the-singing-sea-part-i-december-10-update-notice) · [Climate and placement rules](../planner/kaynaklar/HOMELAND-IKLIM-VE-YERLESIM.md)
 
 ## Handle mutations and workers
 
