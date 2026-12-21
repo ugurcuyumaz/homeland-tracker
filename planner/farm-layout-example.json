@@ -1,0 +1,31 @@
+{
+  "notes": [
+    "Example only: plot sizes and footprints are placeholders until measured on the Build grid (F2 grid, F3 snapping).",
+    "Bed mix follows uretim-plani (16 Dec 2026): Strawberry and Cranberry under Cooling Units, Agave and Cocoa under Heat Furnaces, light crops under a Sunlamp.",
+    "Baby Ginger and Frostpine are event crops not in the recipe catalog, so their needs are written here."
+  ],
+  "range": 9,
+  "gap": 0,
+  "plots": [
+    { "id": "P1", "x": 0, "y": 0, "width": 24, "height": 24 },
+    { "id": "P2", "x": 24, "y": 0, "width": 24, "height": 24 },
+    { "id": "P5", "x": 0, "y": 24, "width": 24, "height": 24 }
+  ],
+  "blocked": [
+    { "label": "path", "x": 0, "y": 11, "width": 48, "height": 1 }
+  ],
+  "units": { "Heat Furnace": 3, "Cooling Unit": 3, "Sunlamp": 2, "Storage Unit": 3 },
+  "maxLevels": { "Farmland": 7, "Woodland": 6 },
+  "modules": { "Ecological Module": 7 },
+  "beds": [
+    { "crop": "Strawberry", "count": 16 },
+    { "crop": "Cranberry", "count": 6 },
+    { "crop": "Agave", "count": 4 },
+    { "crop": "Premium Wheat", "count": 4 },
+    { "crop": "Baby Ginger", "count": 2, "temperature": 1 },
+    { "crop": "Cocoa", "facility": "Woodland", "count": 4 },
+    { "crop": "Coconut", "facility": "Woodland", "count": 1 },
+    { "crop": "Maple Syrup", "facility": "Woodland", "count": 3 },
+    { "crop": "Frostpine Needles", "facility": "Woodland", "count": 4, "light": true }
+  ]
+}

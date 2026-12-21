@@ -16,6 +16,20 @@ This project is a fan-made tracker and calculator. It is not affiliated with or 
 
 Contributions are welcome: open an issue or a pull request with corrections to the reference data, new planner features or guide improvements.
 
+## Plan from demand, lay out the farm, check sales
+
+Turkish start-to-finish guide: [rehber/SIFIRDAN_KURULUM.md](rehber/SIFIRDAN_KURULUM.md). Team reference: [rehber/META_TAKIMLAR.md](rehber/META_TAKIMLAR.md).
+
+```powershell
+node planner/demand-chain.mjs rank                    # best value-added recipe per processing facility
+node planner/demand-chain.mjs crops OPTIONS.json      # crops by Home Coin per bed-hour at your levels and climate
+node planner/demand-chain.mjs expand INPUT.json       # targets per hour -> facility copies, beds, stock runway, bottlenecks
+node planner/farm-layout.mjs planner/farm-layout-example.json --svg map.svg   # 2D climate-cluster layout
+node planner/sell-advisor.mjs INVENTORY.json          # sale list: no raw materials, no ingredients, keep >= 50
+```
+
+All three read the 263-recipe catalog through `planner/catalog.mjs`, which also applies post-snapshot recipe changes from `planner/catalog-patches.json`. Climate speed follows the published rules: one step short 80%, two steps short or the opposite climate 50%, light crops stop without a Sunlamp. The layout planner takes footprints and plot rectangles as input because the game does not publish tile sizes; measure them on the Build grid before trusting a map.
+
 ## Tracker
 
 Run from this workspace with Node.js 24. The live database is `%LOCALAPPDATA%\AniimoTracker\tracker.sqlite`. Set `ANIIMO_TRACKER_DB` to open a different database, such as a copy of a backup. The tracker uses SQLite through Node's built-in driver.
