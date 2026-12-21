@@ -23,6 +23,14 @@ This project is a fan-made tracker and calculator. It is not affiliated with or 
 | `db/` | Aniimo database (`data/*.json`: Aniimo, quests, bosses, teams, regions) crawled from [MetaBot.GG](https://metabot.gg/en/aniimo), the crawler, the guide generator and a search tool |
 | `audits/` | The production catalog (263 recipes) used by the planners |
 
+## Plan your roster
+
+```powershell
+node planner/roster-plan.mjs planner/roster-example.json   # teams, farm crew, Homebuilding, Warehouse, releases, open quests
+```
+
+Record your own Aniimo as in `planner/roster-example.json`; see [guides/ROSTER_PLAN.md](guides/ROSTER_PLAN.md).
+
 ## Aniimo database and search
 
 ```powershell

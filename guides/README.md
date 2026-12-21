@@ -9,6 +9,7 @@
 | [META_TEAMS.md](META_TEAMS.md) | Community vote, boss and Egg Heist teams, effect of the latest update |
 | [BOSSES.md](BOSSES.md) | 27 bosses: location, weakness, best damage dealers, breakers, supports, easiest team |
 | [REGIONS.md](REGIONS.md) | Level band and contents of 24 regions, and 125 Aniimo that need weather, night or a quest |
+| [ROSTER_PLAN.md](ROSTER_PLAN.md) | Deciding teams, the smallest farm crew, Wishstar residents, the Warehouse and what to release from your own roster |
 | [SETUP_FROM_SCRATCH.md](SETUP_FROM_SCRATCH.md) | Building or rebuilding Homeland: RV order, land, production chain, workers, selling |
 | [FARMLAND_GUIDE.md](FARMLAND_GUIDE.md) | Reading the Farmland cycle, picking recipes, season seed budget |
 | [FARM_STAFFING_PLAN.md](FARM_STAFFING_PLAN.md) | Smallest worker crew and Wishstar |
