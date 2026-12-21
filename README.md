@@ -7,8 +7,8 @@ This project is a fan-made tracker and calculator. It is not affiliated with or 
 ## Getting started
 
 1. Install [Node.js 24](https://nodejs.org/) and download this repository (Code → Download ZIP, or `git clone`).
-2. Open a terminal in the folder and run `node --test planner/*.test.mjs tracker/*.test.mjs veri/*.test.mjs` to check that everything works.
-3. Read the [guide index](rehber/README.md). For a new or rebuilt Homeland, start with [SIFIRDAN_KURULUM.md](rehber/SIFIRDAN_KURULUM.md).
+2. Open a terminal in the folder and run `node --test planner/*.test.mjs tracker/*.test.mjs db/*.test.mjs` to check that everything works.
+3. Read the [guide index](guides/README.md). For a new or rebuilt Homeland, start with [SETUP_FROM_SCRATCH.md](guides/SETUP_FROM_SCRATCH.md).
 4. Copy `planner/farm-layout-example.json`, put in your own plots, bed counts and measured footprints, and run `node planner/farm-layout.mjs YOUR-FILE.json --svg map.svg`.
 5. Place everything yourself in game. The tools only plan and check; they never press keys or click in the game.
 
@@ -18,22 +18,22 @@ This project is a fan-made tracker and calculator. It is not affiliated with or 
 | --- | --- |
 | `tracker/` | Node.js command-line tracker: roster, stock, upgrade and facility records in SQLite, plus the companion briefing, farm scenario and before/after verification tools |
 | `planner/` | Homeland planners: worker staffing (`facility-staffing.mjs`), evolution lookup (`aniimo-evolutions.mjs`), production comparison (`production-review.mjs`), layout review (`layout-review.mjs`) and Homeland planning (`plan-homeland.mjs`), with example inputs |
-| `planner/kaynaklar/` | Reference tables of forms, abilities and evolutions (CSV) and Homeland climate notes |
-| `rehber/` | Turkish guides: every quest step by step, an encyclopedia of all Aniimo, teams and tier lists, bosses, regions and conditional spawns, daily and endgame checklists, Homeland set-up, Farmland and farm staffing |
-| `veri/` | Aniimo database (`data/*.json`: Aniimo, quests, bosses, teams, regions) crawled from [MetaBot.GG](https://metabot.gg/en/aniimo), the crawler, the guide generator and a search tool |
+| `planner/sources/` | Reference tables of forms, abilities and evolutions (CSV) and Homeland climate notes |
+| `guides/` | Guides: every quest step by step, an encyclopedia of all Aniimo, teams and tier lists, bosses, regions and conditional spawns, daily and endgame checklists, Homeland set-up, Farmland and farm staffing |
+| `db/` | Aniimo database (`data/*.json`: Aniimo, quests, bosses, teams, regions) crawled from [MetaBot.GG](https://metabot.gg/en/aniimo), the crawler, the guide generator and a search tool |
 | `audits/` | The production catalog (263 recipes) used by the planners |
 
 ## Aniimo database and search
 
 ```powershell
-node veri/ara.mjs aniimo Stellarys        # stats, skills, where to find, evolution, teams
-node veri/ara.mjs gorev "barren beach"    # quest steps
-node veri/ara.mjs boss blazen             # boss location, weakness, counters
-node veri/ara.mjs bolge "Nimbus Fields"   # Aniimo, conditional spawns and bosses in a region
-node veri/ara.mjs takim Fire              # game-recommended team (or a role: DPS, Breaker, ...)
-node veri/ara.mjs karsi Fire              # best Aniimo to bring against an element
-node veri/crawl.mjs                       # refresh the database after a game update (about 7 minutes)
-node veri/build-guides.mjs                # regenerate the guides in rehber/
+node db/search.mjs aniimo Stellarys        # stats, skills, where to find, evolution, teams
+node db/search.mjs quest "barren beach"    # quest steps
+node db/search.mjs boss blazen             # boss location, weakness, counters
+node db/search.mjs region "Nimbus Fields"  # Aniimo, conditional spawns and bosses in a region
+node db/search.mjs team Fire               # game-recommended team (or a role: DPS, Breaker, ...)
+node db/search.mjs counter Fire            # best Aniimo to bring against an element
+node db/crawl.mjs                          # refresh the database after a game update (about 7 minutes)
+node db/build-guides.mjs                   # regenerate the guides in guides/
 ```
 
 The data comes from [MetaBot.GG](https://metabot.gg/en/aniimo), which allows reuse with a link to the source page; every record keeps its `source` URL and the guides link to it. The crawler waits 1.1 s between requests to stay under the site's limit of about 60 per minute. On Node 22 behind a proxy, set `NODE_USE_ENV_PROXY=1`.
@@ -42,7 +42,7 @@ Contributions are welcome: open an issue or a pull request with corrections to t
 
 ## Plan from demand, lay out the farm, check sales
 
-Turkish start-to-finish guide: [rehber/SIFIRDAN_KURULUM.md](rehber/SIFIRDAN_KURULUM.md). Team reference: [rehber/META_TAKIMLAR.md](rehber/META_TAKIMLAR.md).
+Start-to-finish guide: [guides/SETUP_FROM_SCRATCH.md](guides/SETUP_FROM_SCRATCH.md). Team reference: [guides/META_TEAMS.md](guides/META_TEAMS.md).
 
 ```powershell
 node planner/demand-chain.mjs rank                    # best value-added recipe per processing facility
@@ -120,7 +120,7 @@ Run `node tracker/cli.mjs capture latest` to find the newest local run containin
 
 Every game action is made by the player through the game's own controls. The CLI computes review lists and material estimates from recorded evidence. It cannot see new game state on its own.
 
-Use the [farm staffing and Wishstar plan](rehber/FARM_STAFFING_PLAN.md) to compare crews from those observations. Store current worker and facility readings with their screen references. Keep proposed assignments, modeled throughput, and collectible Wishstar estimates in the planning handoff.
+Use the [farm staffing and Wishstar plan](guides/FARM_STAFFING_PLAN.md) to compare crews from those observations. Store current worker and facility readings with their screen references. Keep proposed assignments, modeled throughput, and collectible Wishstar estimates in the planning handoff.
 
 Run all regression checks with `node --test tracker/*.test.mjs planner/*.test.mjs`.
 

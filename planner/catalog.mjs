@@ -92,7 +92,7 @@ export function isIngredient(catalog, name) {
 
 // Seconds for one batch. Electric time applies only to workload recipes that publish one.
 export function batchSeconds(recipe, { electric = false } = {}) {
-  if (recipe.mode === 'zamanlı yetiştirme' || recipe.baseGrowSeconds) return recipe.baseGrowSeconds ?? null;
+  if (recipe.mode === 'timed growth' || recipe.baseGrowSeconds) return recipe.baseGrowSeconds ?? null;
   if (electric && recipe.electricNominalSeconds) return recipe.electricNominalSeconds;
   return recipe.workerReferenceSeconds ?? recipe.electricNominalSeconds ?? null;
 }

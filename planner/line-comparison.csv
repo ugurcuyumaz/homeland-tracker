@@ -1,0 +1,15 @@
+﻿Option,Sale HC/unit,Conversion input,Alternative sale value of input,Extra HC/unit,Fixed resource unit,Extra HC per scarce resource,Facility level or shift ready in model
+Coconut Cookie,3700,5 Coconut + 15 Premium Wheat,1880,1820,Coconut,364.0,conditional
+Shredded Coconut,1470,5 Coconut,1100,370,Coconut,74.0,conditional
+Coconut Oil,1580,5 Coconut,1100,480,Coconut,96.0,conditional
+Coconut Cooler,1650,5 Coconut,1100,550,Coconut,110.0,needs a slot/recipe or shift check
+Premium Jello,5520,6 Petals + 1 Maple Sugar Chunk + 6 Deep Rock Spring Water,3340,2180,Deep Rock Spring Water,363.33,conditional
+Grape Lemon Drink,2970,9 Grapes + 16 Lemon + 6 Deep Rock Spring Water,1993,977,Deep Rock Spring Water,162.83,needs a slot/recipe or shift check
+Walnut Milk,2270,6 Walnut + 6 Deep Rock Spring Water,1620,650,Deep Rock Spring Water,108.33,needs a slot/recipe or shift check
+Porcelain,2960,4 Quartz Ore + 6 Deep Rock Spring Water,2100,860,Deep Rock Spring Water,143.33,needs a slot/recipe or shift check
+Ginseng Water,2670,3 Ginseng + 6 Deep Rock Spring Water,1740,930,Deep Rock Spring Water,155.0,needs a slot/recipe or shift check
+Ginseng Porridge,2440,3 Ginseng + 36 Rice,1200,1240,Ginseng,413.33,conditional
+Ginseng Powder,1160,3 Ginseng,840,320,Ginseng,106.67,needs a slot/recipe or shift check
+Advanced Lemon Incense,900,12 Lemon + 2 Aromathyst,304,596,Lemon,49.67,conditional
+Sugarcane Juice,650,6 Sugarcane,486,164,Sugarcane,27.33,conditional
+Pearl Necklace,3210,2 Pearl + 6 Palm Bark,1620,1590,Pearl,795.0,needs a slot/recipe or shift check

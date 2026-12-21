@@ -245,7 +245,8 @@ export function parseBoss(html, slug) {
     if (k >= 0 && k < a) b[key] = L[k + 1];
   }
   const more = idx(L, 'Read More');
-  b.notes = L.slice(idx(L, 'Data Methodology') + 1, more);
+  const notesEnd = findIdx(L, (l) => l === 'Read More' || l === 'MetaBot Desktop', idx(L, 'Data Methodology'));
+  b.notes = L.slice(idx(L, 'Data Methodology') + 1, notesEnd);
   b.where = L.find((l) => l.startsWith(`${b.name} guards`) || l.startsWith(`${b.name} appears`) || l.startsWith(`${b.name} spawns`) || l.startsWith(`${b.name} roams`)) ?? '';
   b.weakness = L.find((l) => l.startsWith(`${b.name} is `) && l.includes('extra damage')) ?? '';
   const list = (header) => {
