@@ -80,3 +80,18 @@ test('open quests come back with their steps', () => {
   assert.ok(plan.quests[0].steps.length >= 5);
   assert.match(report(planRoster({ ...example, activeQuests: ['No Such Quest'] }, species)), /not in the quest database/);
 });
+
+test('movePasses orders release first and lists each pass box by box', async () => {
+  const { movePasses } = await import('./roster-plan.mjs');
+  const passes = movePasses([
+    { id: 'a', name: 'Zed', from: 'storage', box: 3, to: 'warehouse' },
+    { id: 'b', name: 'Amo', from: 'storage', box: 1, to: 'warehouse' },
+    { id: 'c', name: 'Bee', from: 'storage', box: 2, to: 'release' },
+    { id: 'd', name: 'Cat', from: 'warehouse', box: null, to: 'team 1' },
+    { id: 'e', name: 'Dog', from: 'warehouse', box: null, to: 'farm' },
+  ]);
+  assert.deepEqual(passes.map((p) => p.to), ['release', 'warehouse', 'farm', 'team 1']);
+  assert.deepEqual(passes[1].moves.map((m) => m.id), ['b', 'a']);
+  assert.equal(passes[1].boxes, 2);
+  assert.match(passes[0].hint, /Manage/);
+});
