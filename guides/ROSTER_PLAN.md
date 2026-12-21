@@ -18,6 +18,7 @@ Open **Aniimo Management** and the **Aniimo Warehouse** and write one entry per 
 | `species`, `form` | As the game shows them (`Glacy`, `Prismana Form`). Prismana, Sparkling, Alpha and Keepsake copies are never suggested for release |
 | `level`, `cp` | From the detail screen |
 | `location` | Where it is now: `team`, `farm`, `homebuilding`, `warehouse` or `storage` |
+| `box` | Optional storage box number (1–25). Moves are then listed box by box, so each box is opened once |
 | `jobs` | The copy's Homeland job levels, for example `{ "Grass": 3, "Hauling": 3 }`. Left out, the species' levels are used and the plan asks you to check the copy |
 | `wishstarsPerDay` | The Wishstar rate the copy shows as a Homebuilding resident |
 | `locked` | `true` for a copy you never want moved or released |
@@ -39,3 +40,38 @@ Also fill in:
 7. **Moves:** only the copies whose place changes, from where they are now to where the plan puts them.
 
 Keep battle copies out of Homeland: an assigned Aniimo leaves the battle roster. Measure one full farm cycle after changing the crew, as in [FARM_STAFFING_PLAN.md](FARM_STAFFING_PLAN.md).
+
+## Making the moves fast (by hand, inside the game's rules)
+
+The game has no bulk "move to Homeland" button, but its storage screen does most of the work in a
+few clicks. The plan's move list is grouped into passes that match these tools:
+
+1. **Release pass first** (frees slots). Open storage with **P**, use **Filter** (Rarity, Element,
+   Rating, Combat Role or your own mark) to show only the candidates, click **Manage**, tick
+   **Select all on this page**, untick anything you want to keep, then **Release → Confirm**.
+   Releases are permanent and training materials are not refunded.
+2. **Storage pass.** In Manage mode, tick the copies on one page and drag the whole group into
+   another box. **Lock** your team and worker boxes first so sorting and bulk actions skip them.
+3. **Homeland and team passes.** Assign the farm crew and Homebuilding residents, then swap team
+   members on the party screen.
+
+Ways to save time later:
+
+- **Auto release** in the Research Console report can release new catches by Potential rating
+  (for example Common and Good) as they come in, so storage fills up more slowly.
+- **Marks** (the star button on an Aniimo) can be filtered on. Marking the plan's release
+  candidates once lets you release them later with one filter and one Manage pass.
+- Sorting by **Potential Score** or **Rating** and flipping the direction puts the weakest first.
+
+Storage holds 25 boxes of 24 (600 Aniimo) and cannot be expanded.
+
+Sources: [bulk select in Manage mode](https://allthings.how/aniimo-how-to-bulk-select-aniimos-in-manage-mode/),
+[storage sorting, filters and auto release](https://itemlevel.net/aniimo-storage-box-guide-sorting-filters-auto-release-organization-optimization/),
+[box management](https://gamewith.ai/aniimo/en/articles/how-to-manage-your-aniimo-box).
+
+### Reading the roster fast
+
+The quickest legal way to fill in the roster file is screenshots: open each storage box (sorted the
+same way each time) and the Homeland worker list, take one screenshot per page, and share them. Each
+box page shows 24 Aniimo, so 25 screenshots cover a full storage. The screenshots are read and turned
+into the roster JSON; nothing ever clicks or types in the game.

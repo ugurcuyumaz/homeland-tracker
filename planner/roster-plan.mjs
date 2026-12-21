@@ -192,8 +192,34 @@ function moves(copies, plan) {
   plan.farm.crew.forEach((m) => target.set(m.id, 'farm'));
   plan.home.residents.forEach((m) => target.set(m.id, 'homebuilding'));
   plan.release.forEach((m) => target.set(m.id, 'release'));
-  return copies.map((c) => ({ id: c.id, name: c.name, from: c.location ?? '?', to: target.get(c.id) ?? 'warehouse' }))
+  return copies.map((c) => ({ id: c.id, name: c.name, from: c.location ?? '?', box: c.box ?? null, to: target.get(c.id) ?? 'warehouse' }))
     .filter((m) => norm(m.from) !== norm(m.to) && !(m.to.startsWith('team') && norm(m.from).startsWith('team')));
+}
+
+// Groups moves into passes that match the game's bulk tools, so each pass is one screen of work:
+// release first (frees slots), then storage, then Homeland jobs, then teams. Inside a pass, copies
+// are listed box by box, so you open each storage box once, tick all of them in Manage mode and
+// act on the whole page at once.
+const PASS_ORDER = ['release', 'warehouse', 'farm', 'homebuilding'];
+const PASS_HINT = {
+  release: 'Storage (P) → Manage → tick these → Release → Confirm. Filter by Rating first if they share one.',
+  warehouse: 'Storage (P) → Manage → tick these on each page → drag the group into your warehouse box.',
+  farm: 'Homeland → assign these as workers.',
+  homebuilding: 'Homeland → Homebuilding → assign these as residents.',
+};
+export function movePasses(moves) {
+  const byTo = new Map();
+  for (const m of moves) (byTo.get(m.to) ?? byTo.set(m.to, []).get(m.to)).push(m);
+  const rank = (to) => (PASS_ORDER.includes(to) ? PASS_ORDER.indexOf(to) : PASS_ORDER.length);
+  const boxKey = (m) => (m.box === null || m.box === undefined ? Infinity : Number(m.box));
+  return [...byTo.entries()]
+    .sort(([a], [b]) => rank(a) - rank(b) || a.localeCompare(b))
+    .map(([to, list]) => ({
+      to,
+      hint: PASS_HINT[to] ?? 'Party screen → swap these into the team.',
+      boxes: [...new Set(list.map((m) => m.box ?? '?'))].length,
+      moves: [...list].sort((a, b) => boxKey(a) - boxKey(b) || String(a.from).localeCompare(String(b.from)) || a.name.localeCompare(b.name)),
+    }));
 }
 
 const label = (c) => `${c.name}${c.form ? ` (${c.form})` : ''} #${c.id} ${c.role}, tier ${c.tier}${c.cp ? `, CP ${c.cp}` : ''}${c.level ? `, Lv ${c.level}` : ''}`;
@@ -218,8 +244,11 @@ export function report(plan) {
       for (const st of q.steps) lines.push(`    ${st.n}. [${st.kind}] ${st.text}`);
     }
   }
-  lines.push(`Moves (${plan.moves.length}):`);
-  for (const m of plan.moves) lines.push(`  ${m.name} #${m.id}: ${m.from} → ${m.to}`);
+  lines.push(`Moves (${plan.moves.length}), in passes:`);
+  for (const p of movePasses(plan.moves)) {
+    lines.push(`  → ${p.to} (${p.moves.length}): ${p.hint}`);
+    for (const m of p.moves) lines.push(`    ${m.box !== null ? `box ${m.box} · ` : ''}${m.name} #${m.id} (now ${m.from})`);
+  }
   return lines.join('\n');
 }
 
