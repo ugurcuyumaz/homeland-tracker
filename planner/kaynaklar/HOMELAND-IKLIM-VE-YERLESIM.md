@@ -8,7 +8,8 @@ Topluluk referansıdır. Canlı ekranla çelişirse canlı ekran geçerli. Kayna
 - **Ürün istekleri:** +1 Baby Ginger, Cherry Blossom, Chestnut · +2 Cocoa, Coconut, Agave, Sugarcane, Palm Bark, Natural Rubber · −1 Strawberry, Rose, Apple, Ginseng · −2 Cranberry, Maple Syrup. Tam liste: `audits/2026-12-03/production-data.json` → `recipes[].temperature`.
 - **Eksik iklim:** ±1 eksikse hız %80, ±2 eksikse hız %50 (aniimotools). Aniimoverse ise ürünün "The temperature is not suitable" ile durduğunu söylüyor. Canlı kanıt (16 Aralık): ısıtıcısız Cocoa'da hasat yaklaşık 80 dk, temel süre 40 dk, yani %50 hız.
 - **Ters iklim:** serin ürün ısıtıcının yanında, hiç ünite olmamasından daha kötü durumda. Sıcak, ılık ve soğuk kümeleri ayrı tut.
-- **Sunlamp:** tek tane (bu hesapta 2/2). Lavender, Grapes, Walnut, Orange Flower, Sorghum ve etkinlik ürünleri ışık ister.
+- **Sunlamp:** etrafındaki 9×9 kare, Light işçisi şart. Yerleştirme sınırı RV9'da 1, RV13'te 2, RV19'da 3. Lavender, Grapes, Sorghum, Walnut, Orange Flower ışıksız büyümez; Frostpine Needles ve Starfruit ışıksız %80 hızla büyür.
+- **10 Aralık:** Agave Syrup artık Natural Mineral Spring istiyor (`planner/catalog-patches.json`). Aniimo belirli bir tesise kilitlenebiliyor; iklim ve Sunlamp işçilerini kilitle.
 
 ## Güç
 - **Crackle Generator** watt değerleri: L1 600, L2 800, L3 1.000, L4 1.200, L5 1.500, L6 1.800.

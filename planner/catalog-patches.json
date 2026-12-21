@@ -1,0 +1,15 @@
+{
+  "notes": [
+    "Changes published after the 3 Dec 2026 catalog snapshot. loadCatalog applies them on top of the snapshot.",
+    "Quantities that the patch notes do not give keep the old value; confirm them in the in-game Formula panel."
+  ],
+  "patches": [
+    {
+      "recipe": "Agave Syrup",
+      "facility": "Simmering Pot",
+      "replaceInput": { "from": "Plain Fresh Water", "to": "Natural Mineral Spring" },
+      "source": "https://wikily.gg/aniimo/patches/season-2-echoes-of-the-singing-sea-part-i-december-10-update-notice",
+      "note": "10 Dec 2026 update: Agave Syrup now uses Natural Mineral Spring (Well Lv5). Quantity unconfirmed; sale prices of Agave Syrup and its products rose (amounts not published)."
+    }
+  ]
+}
