@@ -1,0 +1,1729 @@
+{
+ "meta": {
+  "source": "https://metabot.gg/en/aniimo/regions/progression",
+  "gameBuild": "1.0.4168523",
+  "crawledAt": "2026-12-21",
+  "attribution": "Data: MetaBot.GG (https://metabot.gg/en/aniimo), linked per record in `source`."
+ },
+ "data": {
+  "regions": [
+   {
+    "name": "Sunset Shoals",
+    "levels": "",
+    "species": 15,
+    "conditional": 13,
+    "bosses": 1,
+    "chests": 56,
+    "quests": 19
+   },
+   {
+    "name": "Tidehaze Isle",
+    "levels": "",
+    "species": 17,
+    "conditional": 9,
+    "bosses": 1,
+    "chests": 55,
+    "quests": 8
+   },
+   {
+    "name": "Nimbus Fields",
+    "levels": "5–15",
+    "species": 18,
+    "conditional": 6,
+    "bosses": 2,
+    "chests": 72,
+    "quests": 4
+   },
+   {
+    "name": "Breezy Plains",
+    "levels": "10–10",
+    "species": 0,
+    "conditional": 0,
+    "bosses": 0,
+    "chests": 0,
+    "quests": 1
+   },
+   {
+    "name": "Beast Fang Ridge",
+    "levels": "13–35",
+    "species": 17,
+    "conditional": 4,
+    "bosses": 3,
+    "chests": 69,
+    "quests": 6
+   },
+   {
+    "name": "Echoback Landing",
+    "levels": "13–40",
+    "species": 16,
+    "conditional": 4,
+    "bosses": 2,
+    "chests": 34,
+    "quests": 8
+   },
+   {
+    "name": "Sea of Flowers",
+    "levels": "19–28",
+    "species": 20,
+    "conditional": 8,
+    "bosses": 1,
+    "chests": 72,
+    "quests": 18
+   },
+   {
+    "name": "Forest of Falling Stars",
+    "levels": "20–25",
+    "species": 14,
+    "conditional": 5,
+    "bosses": 1,
+    "chests": 77,
+    "quests": 2
+   },
+   {
+    "name": "The Argent Strait",
+    "levels": "28–32",
+    "species": 12,
+    "conditional": 3,
+    "bosses": 1,
+    "chests": 47,
+    "quests": 3
+   },
+   {
+    "name": "Blitzwood",
+    "levels": "29–45",
+    "species": 15,
+    "conditional": 5,
+    "bosses": 1,
+    "chests": 48,
+    "quests": 3
+   },
+   {
+    "name": "The Mistwoods",
+    "levels": "35–37",
+    "species": 15,
+    "conditional": 4,
+    "bosses": 2,
+    "chests": 68,
+    "quests": 5
+   },
+   {
+    "name": "Berylline Vale",
+    "levels": "40–47",
+    "species": 14,
+    "conditional": 6,
+    "bosses": 2,
+    "chests": 66,
+    "quests": 4
+   },
+   {
+    "name": "Rosetower Woods",
+    "levels": "43–50",
+    "species": 19,
+    "conditional": 7,
+    "bosses": 1,
+    "chests": 101,
+    "quests": 9
+   },
+   {
+    "name": "Russet Highlands",
+    "levels": "45–50",
+    "species": 15,
+    "conditional": 11,
+    "bosses": 2,
+    "chests": 91,
+    "quests": 10
+   },
+   {
+    "name": "Zephyrus Landbridge",
+    "levels": "47–57",
+    "species": 15,
+    "conditional": 3,
+    "bosses": 1,
+    "chests": 69,
+    "quests": 1
+   },
+   {
+    "name": "Crescent Bay",
+    "levels": "49–54",
+    "species": 15,
+    "conditional": 3,
+    "bosses": 1,
+    "chests": 83,
+    "quests": 17
+   },
+   {
+    "name": "Driftwise Meadow",
+    "levels": "50–55",
+    "species": 18,
+    "conditional": 6,
+    "bosses": 0,
+    "chests": 47,
+    "quests": 5
+   },
+   {
+    "name": "Tideblossom Coast",
+    "levels": "51–56",
+    "species": 8,
+    "conditional": 4,
+    "bosses": 1,
+    "chests": 25,
+    "quests": 27
+   },
+   {
+    "name": "Rosy Mirelands",
+    "levels": "55–57",
+    "species": 12,
+    "conditional": 1,
+    "bosses": 1,
+    "chests": 51,
+    "quests": 14
+   },
+   {
+    "name": "Wildwater Gorge",
+    "levels": "56–58",
+    "species": 13,
+    "conditional": 1,
+    "bosses": 1,
+    "chests": 36,
+    "quests": 11
+   },
+   {
+    "name": "Cloudreach Falls",
+    "levels": "57–59",
+    "species": 12,
+    "conditional": 3,
+    "bosses": 1,
+    "chests": 31,
+    "quests": 3
+   },
+   {
+    "name": "Whisperwake Isles",
+    "levels": "57–63",
+    "species": 0,
+    "conditional": 0,
+    "bosses": 0,
+    "chests": 0,
+    "quests": 0
+   },
+   {
+    "name": "Frostbound Reaches",
+    "levels": "63–65",
+    "species": 23,
+    "conditional": 4,
+    "bosses": 1,
+    "chests": 65,
+    "quests": 6
+   },
+   {
+    "name": "Icewind Coast",
+    "levels": "63–65",
+    "species": 8,
+    "conditional": 4,
+    "bosses": 0,
+    "chests": 27,
+    "quests": 4
+   }
+  ],
+  "conditional": [
+   {
+    "name": "Baleetle · Snowfield Form",
+    "conditions": [
+     "Weather"
+    ],
+    "details": [
+     "Snowy"
+    ],
+    "foundIn": [
+     "Russet Highlands"
+    ]
+   },
+   {
+    "name": "Blazen · Prismana Form",
+    "conditions": [
+     "Weather",
+     "Prismana Flow",
+     "One at a time"
+    ],
+    "details": [
+     "Appears only during a Prismana Flow (only one will appear at the same time, no respawning) likely [under the lightning storm in Blitzwood] · Prismana Flow · Only one can appear at a time and it does not respawn. · On the Plateau, East of Blitzwood"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Blazen · Timberline Form",
+    "conditions": [
+     "Other condition"
+    ],
+    "details": [
+     "Requires the Wayfarer I title."
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Bonesky · Nighttime Form",
+    "conditions": [
+     "Time of day"
+    ],
+    "details": [
+     "Nighttime"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Bulbly",
+    "conditions": [
+     "Time of day"
+    ],
+    "details": [
+     "Nighttime"
+    ],
+    "foundIn": [
+     "Tideblossom Coast"
+    ]
+   },
+   {
+    "name": "Cheekie · Tempest Form",
+    "conditions": [
+     "Weather"
+    ],
+    "details": [
+     "Windstorm"
+    ],
+    "foundIn": [
+     "Icewind Coast"
+    ]
+   },
+   {
+    "name": "Coinwisp · Coraldune Form",
+    "conditions": [
+     "Other condition"
+    ],
+    "details": [
+     "Look back on Sunset Shoals and relive days gone by"
+    ],
+    "foundIn": [
+     "Sunset Shoals"
+    ]
+   },
+   {
+    "name": "Coraliz · Grotto Form",
+    "conditions": [
+     "Time of day"
+    ],
+    "details": [
+     "[Sunset Shoals Cavern] or [Tidehaze Isle Cavern (Nighttime)]"
+    ],
+    "foundIn": [
+     "Sunset Shoals",
+     "Tidehaze Isle"
+    ]
+   },
+   {
+    "name": "Coraliz · Rainfall Form",
+    "conditions": [
+     "Weather"
+    ],
+    "details": [
+     "Rainy Day · Rainy"
+    ],
+    "foundIn": [
+     "Crescent Bay"
+    ]
+   },
+   {
+    "name": "Cornet",
+    "conditions": [
+     "Chest"
+    ],
+    "details": [
+     "On the island, after opening all shells. · [On the Farthest Island in Argent Strait]"
+    ],
+    "foundIn": [
+     "The Argent Strait"
+    ]
+   },
+   {
+    "name": "Cornet · Prismana Form",
+    "conditions": [
+     "Prismana Flow",
+     "One at a time"
+    ],
+    "details": [
+     "Appears only during a Prismana Flow (only one will appear at the same time, no respawning) likely on the white beach of Argent Strait. · Prismana Flow · Only one can appear at a time and it does not respawn. · White Beach of Argent Strait"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Dewlop · Coastal Form",
+    "conditions": [
+     "Weather",
+     "Time of day"
+    ],
+    "details": [
+     "Appears at low tide at night after the fog is dispelled."
+    ],
+    "foundIn": [
+     "Sunset Shoals",
+     "Tidehaze Isle"
+    ]
+   },
+   {
+    "name": "Dewple · Coastal Form",
+    "conditions": [
+     "Weather",
+     "Time of day"
+    ],
+    "details": [
+     "Appears at low tide at night after the fog is dispelled."
+    ],
+    "foundIn": [
+     "Tidehaze Isle"
+    ]
+   },
+   {
+    "name": "Dreaple",
+    "conditions": [
+     "Quest"
+    ],
+    "details": [
+     "Complete the [Sleeping Flock] event. · 1 Dreaple appears for every 30 Emberpup-family Aniimo caught (this does not stack). · [Near the Riverside Ruins]"
+    ],
+    "foundIn": [
+     "Nimbus Fields"
+    ]
+   },
+   {
+    "name": "Eklue",
+    "conditions": [
+     "Quest"
+    ],
+    "details": [
+     "Completed Sanctum: Soaring Glide · Near the Sanctum in Forest of Falling Stars"
+    ],
+    "foundIn": [
+     "Cloudreach Falls",
+     "Forest of Falling Stars"
+    ]
+   },
+   {
+    "name": "Eklue · Coastal Form",
+    "conditions": [
+     "Quest"
+    ],
+    "details": [
+     "Complete [Sanctum: Soaring Glide] · [Near the Sanctum in the Forest of Falling Stars]"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Eklue · Prismana Form",
+    "conditions": [
+     "Prismana Flow",
+     "One at a time"
+    ],
+    "details": [
+     "Appears during a Prismana Flow (only one can appear at a time, and it won’t respawn). Possibly found [on the mountaintop near the lighthouse on Tidehaze Isle]. · Prismana Flow · Only one appears at a time. Will not respawn. · [On the mountaintop near the lighthouse on Tidehaze Isle]"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Eklue · Snowfield Form",
+    "conditions": [
+     "Weather"
+    ],
+    "details": [
+     "Snowy · In snowy weather or snowy terrain · Prefers to appear in snowy weather or snow-covered areas"
+    ],
+    "foundIn": [
+     "Icewind Coast",
+     "Sunset Shoals"
+    ]
+   },
+   {
+    "name": "Eko · Snowfield Form",
+    "conditions": [
+     "Weather"
+    ],
+    "details": [
+     "Snowy · In snowy weather or snowy terrain · Prefers to appear in snowy weather or snow-covered areas"
+    ],
+    "foundIn": [
+     "Icewind Coast",
+     "Sunset Shoals"
+    ]
+   },
+   {
+    "name": "Fenrier · Nighttime Form",
+    "conditions": [
+     "Time of day"
+    ],
+    "details": [
+     "Nighttime"
+    ],
+    "foundIn": [
+     "Rosetower Woods"
+    ]
+   },
+   {
+    "name": "Flamerion",
+    "conditions": [
+     "Time of day"
+    ],
+    "details": [
+     "Nighttime · Appears after catching 15 Sparkis in a row."
+    ],
+    "foundIn": [
+     "Beast Fang Ridge",
+     "Blitzwood",
+     "Nimbus Fields"
+    ]
+   },
+   {
+    "name": "Flamerion · Flowerfield Form",
+    "conditions": [
+     "Time of day"
+    ],
+    "details": [
+     "Nighttime"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Flamerion · Forest Form",
+    "conditions": [
+     "Time of day"
+    ],
+    "details": [
+     "Nighttime · Appears after catching 15 Forest Form Sparkis in this area in a row."
+    ],
+    "foundIn": [
+     "Berylline Vale",
+     "Driftwise Meadow",
+     "The Mistwoods"
+    ]
+   },
+   {
+    "name": "Flamerion · Highland Form",
+    "conditions": [
+     "Time of day"
+    ],
+    "details": [
+     "Nighttime · Appears after catching 15 Highland Form Sparkis in this area in a row."
+    ],
+    "foundIn": [
+     "Berylline Vale"
+    ]
+   },
+   {
+    "name": "Flutternym · Nighttime Form",
+    "conditions": [
+     "Time of day"
+    ],
+    "details": [
+     "Nighttime"
+    ],
+    "foundIn": [
+     "Rosetower Woods",
+     "Sea of Flowers"
+    ]
+   },
+   {
+    "name": "Gachapus · Coastal Form",
+    "conditions": [
+     "Weather",
+     "Time of day"
+    ],
+    "details": [
+     "Appears at low tide at night after the fog is dispelled."
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Gachapus · Prismana Form",
+    "conditions": [
+     "Prismana Flow",
+     "One at a time"
+    ],
+    "details": [
+     "May appear on the mountain top of the hidden tidal land in Crescent Bay during Prismana Flow . Only one can appear at a time, and it will not respawn. · Prismana Flow · Only one can appear at a time and it will not respawn. · [Mountain Top of the Hidden Tidal Land in Crescent Bay]"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Glacy",
+    "conditions": [
+     "Other condition"
+    ],
+    "details": [
+     "Requires the Student II title."
+    ],
+    "foundIn": [
+     "Nimbus Fields"
+    ]
+   },
+   {
+    "name": "Glacy · Flowerfield Form",
+    "conditions": [
+     "Prismana Flow",
+     "One at a time"
+    ],
+    "details": [
+     "Requires the Student II title. · Appears after catching 15 Sea of Flowers Form Skippies in a row. · Only one can appear at a time and it does not respawn. · Heart Lake in Sea of Flowers"
+    ],
+    "foundIn": [
+     "Sea of Flowers"
+    ]
+   },
+   {
+    "name": "Glacy · Prismana Form",
+    "conditions": [
+     "Prismana Flow",
+     "One at a time"
+    ],
+    "details": [
+     "May appear northwest of the frozen lake in Driftwise Meadow during Prismana Flow . Only one can appear at a time, and it will not respawn. · Prismana Flow · Only one can appear at a time and it does not respawn. · Northwest of the Frozen Lake in Driftwise Meadow"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Glacy · Snowfield Form",
+    "conditions": [
+     "Other condition"
+    ],
+    "details": [
+     "Requires the Student II title."
+    ],
+    "foundIn": [
+     "Driftwise Meadow"
+    ]
+   },
+   {
+    "name": "Glameep · Prismana Form",
+    "conditions": [
+     "Prismana Flow",
+     "One at a time"
+    ],
+    "details": [
+     "May appear on the mountain top of the hidden tidal land in Crescent Bay during Prismana Flow . Only one can appear at a time, and it will not respawn. · Prismana Flow · Only one can appear at a time and it does not respawn. · [Mountain Top of the Hidden Tidal Land in Crescent Bay]"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Glameep · Tempest Form",
+    "conditions": [
+     "Weather",
+     "One at a time"
+    ],
+    "details": [
+     "Storm (Only one can appear at a time and it will not respawn.) · Storm · Only one can appear at a time and it will not respawn."
+    ],
+    "foundIn": [
+     "Crescent Bay"
+    ]
+   },
+   {
+    "name": "Glynsera · Nighttime Form",
+    "conditions": [
+     "Time of day"
+    ],
+    "details": [
+     "Nighttime — appears after catching 8 Bonesky in a row."
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Gracewing",
+    "conditions": [
+     "Quest"
+    ],
+    "details": [
+     "In the sanctum, after removing the barrier in Lumenfly Valley. · Respawns after progressing the quest [The Land Where Dreams Come True]. · [Below the sanctum cliff in Forest of Falling Stars]"
+    ],
+    "foundIn": [
+     "Sea of Flowers"
+    ]
+   },
+   {
+    "name": "Gracewing · Flowerfield Form",
+    "conditions": [
+     "Quest"
+    ],
+    "details": [
+     "In the sanctum, after removing the barrier in Lumenfly Valley. · Respawns after progressing the quest [The Land Where Dreams Come True]. · [Below the sanctum cliff in Forest of Falling Stars]"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Gracewing · Nighttime Form",
+    "conditions": [
+     "Time of day",
+     "Quest"
+    ],
+    "details": [
+     "Nighttime · Spawns during the quest [The Land Where Dreams Come True]. · Below the Sanctum Cliff in Forest of Falling Stars"
+    ],
+    "foundIn": [
+     "Sea of Flowers"
+    ]
+   },
+   {
+    "name": "Gracewing · Timberline Form",
+    "conditions": [
+     "Quest"
+    ],
+    "details": [
+     "Hidden in the pile of dead leaves, after removing the barrier in Lumenfly Valley. · Respawns after progressing the quest [The Land of Dancing Illusions]. · [In the Pile of Dead Leaves]"
+    ],
+    "foundIn": [
+     "Beast Fang Ridge",
+     "Blitzwood"
+    ]
+   },
+   {
+    "name": "Grizbo · Prismana Form",
+    "conditions": [
+     "Weather",
+     "Prismana Flow",
+     "One at a time"
+    ],
+    "details": [
+     "May appear in the snow mountains of Rosetower Woods during Prismana Flow . Only one can appear at a time, and it will not respawn. · Prismana Flow · Only one can appear at a time and it does not respawn. · [In the snow mountains of Rosetower Woods]"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Helgon · Mountain Form",
+    "conditions": [
+     "Other condition"
+    ],
+    "details": [
+     "[Above the Stone Pillar Forest in the Jawling Gathering Area]"
+    ],
+    "foundIn": [
+     "Russet Highlands"
+    ]
+   },
+   {
+    "name": "Helmut · Snowfield Form",
+    "conditions": [
+     "Weather"
+    ],
+    "details": [
+     "Snowy"
+    ],
+    "foundIn": [
+     "Driftwise Meadow",
+     "Russet Highlands"
+    ]
+   },
+   {
+    "name": "Helmut · Timberline Form",
+    "conditions": [
+     "Quest"
+    ],
+    "details": [
+     "Spawns after completing the quest [Secret of the Golden Helmet]."
+    ],
+    "foundIn": [
+     "Russet Highlands"
+    ]
+   },
+   {
+    "name": "Helmwhelp · Mountain Form",
+    "conditions": [
+     "Chest"
+    ],
+    "details": [
+     "Refreshes after opening the Chest hidden inside the rock. · [Platform Above the Stone Pillar Forest in the Jawling Gathering Area]"
+    ],
+    "foundIn": [
+     "Russet Highlands"
+    ]
+   },
+   {
+    "name": "Hexxin · Prismana Form",
+    "conditions": [
+     "Prismana Flow"
+    ],
+    "details": [
+     "Prismana Flow · In the Woods Northwest of the Mistwoods"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Ignitis",
+    "conditions": [
+     "Time of day"
+    ],
+    "details": [
+     "Nighttime"
+    ],
+    "foundIn": [
+     "Berylline Vale"
+    ]
+   },
+   {
+    "name": "Ignitis · Forest Form",
+    "conditions": [
+     "Time of day"
+    ],
+    "details": [
+     "Nighttime · Appears after Basic Form Ignitis defeats 6 Forest Form Wisptises."
+    ],
+    "foundIn": [
+     "The Mistwoods"
+    ]
+   },
+   {
+    "name": "Ignitis · Highland Form",
+    "conditions": [
+     "Time of day"
+    ],
+    "details": [
+     "Nighttime · Appears after Basic Form Ignitis defeats 6 Highland Form Wisptises."
+    ],
+    "foundIn": [
+     "Blitzwood",
+     "Zephyrus Landbridge"
+    ]
+   },
+   {
+    "name": "Ignitis · Prismana Form",
+    "conditions": [
+     "Prismana Flow",
+     "One at a time"
+    ],
+    "details": [
+     "Appears only during a Prismana Flow (only one will appear at the same time, no respawning), likely at the edge of the Berylline Vale forest. · Prismana Flow · Only one can appear at a time and it does not respawn. · The edge of the Berylline Vale forest"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Inferlupa · Prismana Form",
+    "conditions": [
+     "Prismana Flow",
+     "One at a time"
+    ],
+    "details": [
+     "Appears only during a Prismana Flow (only one will appear at the same time, no respawning), likely under the giant tree at the westernmost side of Beast Fang Ridge. · Prismana Flow · Only one can appear at a time and it will not respawn. · [Under the giant tree at the westernmost side of Beast Fang Ridge]"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Jabster · Prismana Form",
+    "conditions": [
+     "Prismana Flow",
+     "One at a time"
+    ],
+    "details": [
+     "May appear inside a secret cave at Wildwater Gorge during Prismana Flow. Only one can appear at a time, and it will not respawn. · Prismana Flow · Only one can appear at a time and it will not respawn. · [Inside a secret cave at Wildwater Gorge]"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Jabster · Rainfall Form",
+    "conditions": [
+     "Weather",
+     "One at a time"
+    ],
+    "details": [
+     "Rainy Day · Only one can appear at a time and it will not respawn."
+    ],
+    "foundIn": [
+     "Wildwater Gorge"
+    ]
+   },
+   {
+    "name": "Jabster · Reefspire Form",
+    "conditions": [
+     "Other condition"
+    ],
+    "details": [
+     "Hidden in a frozen hot spring somewhere in the Frostbound Reaches"
+    ],
+    "foundIn": [
+     "Frostbound Reaches"
+    ]
+   },
+   {
+    "name": "Jargoyle",
+    "conditions": [
+     "Weather",
+     "Time of day"
+    ],
+    "details": [
+     "Appears at low tide at night after the fog is dispelled."
+    ],
+    "foundIn": [
+     "Tidehaze Isle"
+    ]
+   },
+   {
+    "name": "Jargoyle · Snowfield Form",
+    "conditions": [
+     "Weather"
+    ],
+    "details": [
+     "In snowy weather or snowy terrain · Prefers to appear in snowy weather or snow-covered areas"
+    ],
+    "foundIn": [
+     "Tidehaze Isle"
+    ]
+   },
+   {
+    "name": "Jarley · Snowfield Form",
+    "conditions": [
+     "Weather"
+    ],
+    "details": [
+     "In snowy weather or snowy terrain · Prefers to appear in snowy weather or snow-covered areas"
+    ],
+    "foundIn": [
+     "Icewind Coast",
+     "Tidehaze Isle"
+    ]
+   },
+   {
+    "name": "Jartillary",
+    "conditions": [
+     "Weather",
+     "Time of day"
+    ],
+    "details": [
+     "Appears at low tide at night after the fog is dispelled."
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Jartillary · Prismana Form",
+    "conditions": [
+     "Weather",
+     "Time of day"
+    ],
+    "details": [
+     "Appears at low tide at night after the fog is dispelled."
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Jawling · Mountain Form",
+    "conditions": [
+     "Other condition"
+    ],
+    "details": [
+     "[Inside the ruins on the northern cliff of the Sanctum: First Sight]"
+    ],
+    "foundIn": [
+     "Russet Highlands"
+    ]
+   },
+   {
+    "name": "Jeburst · Tempest Form",
+    "conditions": [
+     "Weather",
+     "One at a time"
+    ],
+    "details": [
+     "Storm · Will not respawn while one is present."
+    ],
+    "foundIn": [
+     "Cloudreach Falls"
+    ]
+   },
+   {
+    "name": "Jeglid · Tempest Form",
+    "conditions": [
+     "Weather",
+     "One at a time"
+    ],
+    "details": [
+     "Storm (Only one can appear at a time and it will not respawn.) · Storm"
+    ],
+    "foundIn": [
+     "Cloudreach Falls"
+    ]
+   },
+   {
+    "name": "Luminelle",
+    "conditions": [
+     "Time of day"
+    ],
+    "details": [
+     "Nighttime"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Luminelle · Prismana Form",
+    "conditions": [
+     "Prismana Flow",
+     "One at a time"
+    ],
+    "details": [
+     "May appear on the west side of Tideblossom Coast during Prismana Flow. Only one can appear at a time, and it will not respawn. · Prismana Flow · Only one can appear at a time and it does not respawn. · [West side of Tideblossom Coast]"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Luminelle · Rainfall Form",
+    "conditions": [
+     "Weather",
+     "One at a time"
+    ],
+    "details": [
+     "Thunderstorm (Only one will appear at the same time, no respawning) · Rainy or thunderstorm · Only one can appear at a time and it does not respawn."
+    ],
+    "foundIn": [
+     "Tideblossom Coast"
+    ]
+   },
+   {
+    "name": "Magmarex · Prismana Form",
+    "conditions": [
+     "Prismana Flow",
+     "One at a time"
+    ],
+    "details": [
+     "Prismana Flow appears (only one can appear at a time and it will not respawn), possibly on the scorched rock of the Mysterious Island. · Prismana Flow · Only one can appear at a time and it does not respawn. · [On the scorched rocks of the mysterious island]"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Melloblum",
+    "conditions": [
+     "Prismana Flow",
+     "Quest"
+    ],
+    "details": [
+     "In the Maze of Thorns, after learning the secret of Melloblum’s Dance of Blissful Bloom. · Respawns after progressing the quest [Flowers and Thorns - Rosetower Wood]. · [Deep in the Maze of Thorns]"
+    ],
+    "foundIn": [
+     "Rosetower Woods"
+    ]
+   },
+   {
+    "name": "Melloblum · Prismana Form",
+    "conditions": [
+     "Prismana Flow",
+     "Quest"
+    ],
+    "details": [
+     "After uncovering the secret of Melloblum’s Dance of Blissful Bloom in the Maze of Thorns · Refreshes after progressing the quest \"Flowers and Thorns: Rosetower Woods.\" · [Deep within the Maze of Thorns]"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Minespine · Plateau Form",
+    "conditions": [
+     "Other condition"
+    ],
+    "details": [
+     "Requires the Wayfarer I title."
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Nimbi · Rainfall Form",
+    "conditions": [
+     "Weather"
+    ],
+    "details": [
+     "Rainy · Rainy or Thunderstorm"
+    ],
+    "foundIn": [
+     "Nimbus Fields",
+     "The Argent Strait"
+    ]
+   },
+   {
+    "name": "Panpanta · Nighttime Form",
+    "conditions": [
+     "Time of day"
+    ],
+    "details": [
+     "Nighttime"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Panpanta · Prismana Form",
+    "conditions": [
+     "Prismana Flow",
+     "One at a time"
+    ],
+    "details": [
+     "Appears only during a Prismana Flow (only one will appear at the same time, no respawning) likely [on the distant island of Echoback Landing] · Prismana Flow · Only one can appear at a time and it does not respawn. · [Distant island of Echoback Landing]"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Pawney · Prismana Form",
+    "conditions": [
+     "Weather",
+     "Prismana Flow",
+     "One at a time"
+    ],
+    "details": [
+     "Appears only during a Prismana Flow (only one will appear at the same time, no respawning), likely on the south side of Rainbow Woods. · Prismana Flow · Only one can appear at a time and it does not respawn. · [South side of Rainbow Woods]"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Pawney · Snowfield Form",
+    "conditions": [
+     "Weather"
+    ],
+    "details": [
+     "Snowy"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Piopiota · Nighttime Form",
+    "conditions": [
+     "Time of day"
+    ],
+    "details": [
+     "Nighttime"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Pomawk",
+    "conditions": [
+     "Time of day",
+     "Quest"
+    ],
+    "details": [
+     "Nighttime · Complete the Pomegg Party. · Top of Grizbo Cave"
+    ],
+    "foundIn": [
+     "Rosetower Woods"
+    ]
+   },
+   {
+    "name": "Pomawk · Flowerfield Form",
+    "conditions": [
+     "Time of day",
+     "Quest"
+    ],
+    "details": [
+     "Nighttime · Complete the Pomegg Party. · [Top of Grizbo Cave]"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Pomawk · Highland Form",
+    "conditions": [
+     "Time of day",
+     "Quest"
+    ],
+    "details": [
+     "Nighttime · Complete the Pomegg Party. · [Top of Grizbo Cave]"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Pomawk · Snowfield Form",
+    "conditions": [
+     "Weather",
+     "Time of day",
+     "One at a time"
+    ],
+    "details": [
+     "Snowy · Snowy night · Only one can appear at a time and it does not respawn. · [Top of Grizbo Cave]"
+    ],
+    "foundIn": [
+     "Rosetower Woods"
+    ]
+   },
+   {
+    "name": "Pomegg · Flowerfield Form",
+    "conditions": [
+     "Weather",
+     "Quest"
+    ],
+    "details": [
+     "Appears near the Amethyst Tree on Tideblossom Coast after uncovering the truth behind Irelia’s sleep. · Spawns during the quest [Rainbow of the Ground] on Tideblossom Coast. · Forest of Falling Stars or Near the Amethyst Tree on Tideblossom Coast"
+    ],
+    "foundIn": [
+     "Forest of Falling Stars",
+     "Rosetower Woods",
+     "Tideblossom Coast"
+    ]
+   },
+   {
+    "name": "Pomegg · Snowfield Form",
+    "conditions": [
+     "Weather"
+    ],
+    "details": [
+     "Snowy"
+    ],
+    "foundIn": [
+     "Driftwise Meadow",
+     "Rosetower Woods",
+     "Sea of Flowers"
+    ]
+   },
+   {
+    "name": "Popapus · Coastal Form",
+    "conditions": [
+     "Weather",
+     "Time of day"
+    ],
+    "details": [
+     "Appears at low tide at night after the fog is dispelled."
+    ],
+    "foundIn": [
+     "Tidehaze Isle"
+    ]
+   },
+   {
+    "name": "Popota · Nighttime Form",
+    "conditions": [
+     "Time of day"
+    ],
+    "details": [
+     "Nighttime"
+    ],
+    "foundIn": [
+     "Echoback Landing"
+    ]
+   },
+   {
+    "name": "Pouchwisp · Coraldune Form",
+    "conditions": [
+     "Other condition"
+    ],
+    "details": [
+     "Look back on Sunset Shoals and relive days gone by"
+    ],
+    "foundIn": [
+     "Sunset Shoals"
+    ]
+   },
+   {
+    "name": "Prawnch · Reefspire Form",
+    "conditions": [
+     "Other condition"
+    ],
+    "details": [
+     "Hidden in a frozen hot spring somewhere in the Frostbound Reaches"
+    ],
+    "foundIn": [
+     "Frostbound Reaches"
+    ]
+   },
+   {
+    "name": "Reefish · Grotto Form",
+    "conditions": [
+     "Time of day"
+    ],
+    "details": [
+     "[Sunset Shoals Cavern] or [Tidehaze Isle Cavern (Nighttime)]"
+    ],
+    "foundIn": [
+     "Sunset Shoals",
+     "Tidehaze Isle"
+    ]
+   },
+   {
+    "name": "Reefish · Rainfall Form",
+    "conditions": [
+     "Weather"
+    ],
+    "details": [
+     "Rainy Day · Rainy"
+    ],
+    "foundIn": [
+     "Crescent Bay"
+    ]
+   },
+   {
+    "name": "Rookey · Snowfield Form",
+    "conditions": [
+     "Weather"
+    ],
+    "details": [
+     "Snowy, hidden inside snowballs · Near Sanctum: First Sight"
+    ],
+    "foundIn": [
+     "Russet Highlands"
+    ]
+   },
+   {
+    "name": "Rookey · Timberline Form",
+    "conditions": [
+     "Other condition"
+    ],
+    "details": [
+     "Refreshes after completing \"The Secret of the Golden Helmet.\""
+    ],
+    "foundIn": [
+     "Russet Highlands"
+    ]
+   },
+   {
+    "name": "Scorchhowl · Prismana Form",
+    "conditions": [
+     "Prismana Flow",
+     "One at a time"
+    ],
+    "details": [
+     "Appears only during a Prismana Flow (only one will appear at the same time, no respawning), likely under the giant tree at the westernmost side of Beast Fang Ridge. · Prismana Flow · Only one can appear at a time and it does not respawn. · Under the Giant Tree at the Westernmost Side of Beast Fang Ridge"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Scorchhowl · Thunderstorm Form",
+    "conditions": [
+     "Weather",
+     "One at a time"
+    ],
+    "details": [
+     "Thunderstorm (Only one will appear at the same time, no respawning) · Thunderstorm · Only one can appear at a time and it does not respawn."
+    ],
+    "foundIn": [
+     "Beast Fang Ridge"
+    ]
+   },
+   {
+    "name": "Scrubbit · Prismana Form",
+    "conditions": [
+     "Prismana Flow",
+     "Prismana Flow"
+    ],
+    "details": [],
+    "foundIn": []
+   },
+   {
+    "name": "Scrubbit · Rainfall Form",
+    "conditions": [
+     "Weather",
+     "One at a time"
+    ],
+    "details": [
+     "Rainy Day · Only one can appear at a time and it will not respawn."
+    ],
+    "foundIn": [
+     "Rosy Mirelands"
+    ]
+   },
+   {
+    "name": "Sherro · Thunderstorm Form",
+    "conditions": [
+     "Weather",
+     "One at a time"
+    ],
+    "details": [
+     "Thunderstorm (Only one will appear at the same time, no respawning) · Thunderstorm · Only one can appear at a time and it does not respawn."
+    ],
+    "foundIn": [
+     "Echoback Landing"
+    ]
+   },
+   {
+    "name": "Sparki",
+    "conditions": [
+     "Time of day"
+    ],
+    "details": [
+     "Nighttime"
+    ],
+    "foundIn": [
+     "Beast Fang Ridge",
+     "Blitzwood",
+     "Nimbus Fields"
+    ]
+   },
+   {
+    "name": "Sparki · Flowerfield Form",
+    "conditions": [
+     "Time of day"
+    ],
+    "details": [
+     "Nighttime"
+    ],
+    "foundIn": [
+     "Sea of Flowers"
+    ]
+   },
+   {
+    "name": "Sparki · Forest Form",
+    "conditions": [
+     "Time of day"
+    ],
+    "details": [
+     "Nighttime"
+    ],
+    "foundIn": [
+     "Berylline Vale",
+     "Driftwise Meadow",
+     "Sea of Flowers",
+     "The Mistwoods"
+    ]
+   },
+   {
+    "name": "Sparki · Highland Form",
+    "conditions": [
+     "Time of day"
+    ],
+    "details": [
+     "Nighttime"
+    ],
+    "foundIn": [
+     "Berylline Vale",
+     "Russet Highlands"
+    ]
+   },
+   {
+    "name": "Squashel · Prismana Form",
+    "conditions": [
+     "Prismana Flow",
+     "One at a time"
+    ],
+    "details": [
+     "May appear on the cliff near Tidefarer Inn during Prismana Flow . Only one can appear at a time, and it will not respawn. · Prismana Flow · Only one appears at a time. Will not respawn. · Cliff Near Tidefarer Inn"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Stashix · Coraldune Form",
+    "conditions": [
+     "Other condition"
+    ],
+    "details": [
+     "Look back on Sunset Shoals and relive days gone by"
+    ],
+    "foundIn": [
+     "Sunset Shoals"
+    ]
+   },
+   {
+    "name": "Stashix · Nighttime Form",
+    "conditions": [
+     "Time of day"
+    ],
+    "details": [
+     "Nighttime"
+    ],
+    "foundIn": [
+     "Sunset Shoals"
+    ]
+   },
+   {
+    "name": "Stellarys · Prismana Form",
+    "conditions": [
+     "Prismana Flow",
+     "One at a time"
+    ],
+    "details": [
+     "May appear under the star tree in the Forest of Falling Stars during Prismana Flow . Only one can appear at a time, and it will not respawn. · Prismana Flow · Only one can appear at a time and it does not respawn. · Under the Star Tree in the Forest of Falling Stars"
+    ],
+    "foundIn": [
+     "Forest of Falling Stars"
+    ]
+   },
+   {
+    "name": "Stellarys · Rainfall Form",
+    "conditions": [
+     "Weather",
+     "One at a time"
+    ],
+    "details": [
+     "Rainy (Only one will appear at the same time, no respawning) · Rainy or thunderstorm · Only one can appear at a time and it does not respawn."
+    ],
+    "foundIn": [
+     "Forest of Falling Stars"
+    ]
+   },
+   {
+    "name": "Streap · Prismana Form",
+    "conditions": [
+     "Prismana Flow",
+     "One at a time"
+    ],
+    "details": [
+     "Appears during Prismana Flow (only one appears at a time and does not respawn) and may be found [in the cave beneath the hot springs in the Frostbound Reaches] · Prismana Flow · Only one appears at a time and does not respawn · [In the cave beneath the hot springs in the Frostbound Reaches]"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Sugartini · Prismana Form",
+    "conditions": [
+     "Prismana Flow",
+     "One at a time"
+    ],
+    "details": [
+     "May appear atop a flat-top mesa at Rosy Mirelands during Prismana Flow. Only one can appear at a time, and it will not respawn. · Prismana Flow · Only one can appear at a time and it will not respawn. · [Atop a flat-top mesa at Rosy Mirelands]"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Susuta · Nighttime Form",
+    "conditions": [
+     "Time of day"
+    ],
+    "details": [
+     "Nighttime"
+    ],
+    "foundIn": [
+     "Echoback Landing"
+    ]
+   },
+   {
+    "name": "Tempecho · Coraldune Form",
+    "conditions": [
+     "Other condition"
+    ],
+    "details": [
+     "Look back on Sunset Shoals and relive days gone by"
+    ],
+    "foundIn": [
+     "Frostbound Reaches",
+     "Sunset Shoals"
+    ]
+   },
+   {
+    "name": "Tempelody · Coraldune Form",
+    "conditions": [
+     "Other condition"
+    ],
+    "details": [
+     "Look back on Sunset Shoals and relive days gone by"
+    ],
+    "foundIn": [
+     "Sunset Shoals"
+    ]
+   },
+   {
+    "name": "Thornblade · Prismana Form",
+    "conditions": [
+     "Prismana Flow",
+     "One at a time"
+    ],
+    "details": [
+     "Appears only during a Prismana Flow (only one will appear at the same time, no respawning) likely in the collapsed ruins of the Sea of Flowers · Prismana Flow · Only one can appear at a time and it does not respawn. · Collapsed Ruins of the Sea of Flowers"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Thornblade · Thunderstorm Form",
+    "conditions": [
+     "Weather",
+     "One at a time"
+    ],
+    "details": [
+     "Thunderstorm (Only one will appear at the same time, no respawning) · Rainy or thunderstorm · Only one can appear at a time and it does not respawn."
+    ],
+    "foundIn": [
+     "Sea of Flowers"
+    ]
+   },
+   {
+    "name": "Tressix · Coraldune Form",
+    "conditions": [
+     "Other condition"
+    ],
+    "details": [
+     "Look back on Sunset Shoals and relive days gone by"
+    ],
+    "foundIn": [
+     "Sunset Shoals"
+    ]
+   },
+   {
+    "name": "Tressix · Nighttime Form",
+    "conditions": [
+     "Time of day"
+    ],
+    "details": [
+     "Nighttime"
+    ],
+    "foundIn": [
+     "Frostbound Reaches",
+     "Sunset Shoals",
+     "Tidehaze Isle"
+    ]
+   },
+   {
+    "name": "Tromber",
+    "conditions": [
+     "Weather"
+    ],
+    "details": [
+     "Rainy · Rainy or thunderstorm"
+    ],
+    "foundIn": [
+     "The Argent Strait"
+    ]
+   },
+   {
+    "name": "Tromber · Beach Form",
+    "conditions": [
+     "Weather"
+    ],
+    "details": [
+     "Rainy or thunderstorm"
+    ],
+    "foundIn": [
+     "Forest of Falling Stars"
+    ]
+   },
+   {
+    "name": "Tubster · Beach Form",
+    "conditions": [
+     "Other condition"
+    ],
+    "details": [
+     "Appears after collecting all incredible eggs in the area."
+    ],
+    "foundIn": [
+     "Echoback Landing"
+    ]
+   },
+   {
+    "name": "Tubster · Highland Form",
+    "conditions": [
+     "Other condition"
+    ],
+    "details": [
+     "Appears after collecting all incredible eggs in the area."
+    ],
+    "foundIn": [
+     "Russet Highlands",
+     "Zephyrus Landbridge"
+    ]
+   },
+   {
+    "name": "Turbo · Plateau Form",
+    "conditions": [
+     "Other condition"
+    ],
+    "details": [
+     "Requires the Wayfarer I title."
+    ],
+    "foundIn": [
+     "Driftwise Meadow"
+    ]
+   },
+   {
+    "name": "Turbo · Prismana Form",
+    "conditions": [
+     "Prismana Flow",
+     "One at a time"
+    ],
+    "details": [
+     "May appear on the grassland near the Bloom during Prismana Flow . Only one can appear at a time, and it will not respawn. · Prismana Flow · Only one can appear at a time and it does not respawn. · [Turf near the Bloom]"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Turbo · Rainfall Form",
+    "conditions": [
+     "Weather"
+    ],
+    "details": [
+     "Rainy · Rainy or thunderstorm"
+    ],
+    "foundIn": [
+     "Nimbus Fields"
+    ]
+   },
+   {
+    "name": "Veilfloat",
+    "conditions": [
+     "Time of day"
+    ],
+    "details": [
+     "Nighttime"
+    ],
+    "foundIn": [
+     "Tideblossom Coast"
+    ]
+   },
+   {
+    "name": "Waleetle · Snowfield Form",
+    "conditions": [
+     "Weather"
+    ],
+    "details": [
+     "Snowy"
+    ],
+    "foundIn": [
+     "Russet Highlands"
+    ]
+   },
+   {
+    "name": "Wavwal · Prismana Form",
+    "conditions": [
+     "Prismana Flow",
+     "One at a time"
+    ],
+    "details": [
+     "Appears during Prismana Flow (only one appears at a time and does not respawn) and may be found [on the ruined altar on the Frozen Coast] · Prismana Flow · Only one appears at a time and does not respawn · [On the ruined altar on the Frozen Coast]"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Wavwal · Tempest Form",
+    "conditions": [
+     "Weather"
+    ],
+    "details": [
+     "Windstorm"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Whirlbite · Prismana Form",
+    "conditions": [
+     "Prismana Flow",
+     "One at a time"
+    ],
+    "details": [
+     "May appear in a mountain water pool at Cloudreach Falls during Prismana Flow. Only one can appear at a time, and it will not respawn. · Prismana Flow · Only one can appear at a time and it will not respawn. · [In a mountain water pool at Cloudreach Falls]"
+    ],
+    "foundIn": []
+   },
+   {
+    "name": "Wisptis",
+    "conditions": [
+     "Time of day"
+    ],
+    "details": [
+     "Nighttime"
+    ],
+    "foundIn": [
+     "Berylline Vale"
+    ]
+   },
+   {
+    "name": "Wisptis · Forest Form",
+    "conditions": [
+     "Time of day"
+    ],
+    "details": [
+     "Nighttime"
+    ],
+    "foundIn": [
+     "The Mistwoods"
+    ]
+   },
+   {
+    "name": "Wisptis · Highland Form",
+    "conditions": [
+     "Time of day"
+    ],
+    "details": [
+     "Nighttime"
+    ],
+    "foundIn": [
+     "Blitzwood",
+     "Zephyrus Landbridge"
+    ]
+   }
+  ]
+ }
+}

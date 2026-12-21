@@ -1,0 +1,1036 @@
+{
+ "meta": {
+  "source": "https://metabot.gg/en/aniimo/teams",
+  "gameBuild": "1.0.4168523",
+  "crawledAt": "2026-12-21",
+  "attribution": "Data: MetaBot.GG (https://metabot.gg/en/aniimo), linked per record in `source`."
+ },
+ "data": {
+  "recommended": [
+   {
+    "element": "Fire",
+    "members": [
+     {
+      "name": "Scorchhowl",
+      "role": "DPS",
+      "element": "Fire",
+      "obtainability": "Moderate"
+     },
+     {
+      "name": "Stromp",
+      "role": "Breaker",
+      "element": "Fire",
+      "obtainability": "Hard to get"
+     },
+     {
+      "name": "Streap",
+      "role": "Support",
+      "element": "Fire",
+      "obtainability": "Moderate"
+     }
+    ],
+    "profile": {
+     "Damage": "Medium",
+     "Break": "High",
+     "Healing": "Low",
+     "Support": "High",
+     "Energy": "Low"
+    },
+    "sharedWeakness": [
+     "Water",
+     "Earth"
+    ],
+    "pound": "Has a Pound skill for Tunneling foes"
+   },
+   {
+    "element": "Water",
+    "members": [
+     {
+      "name": "Tempestra",
+      "role": "DPS",
+      "element": "Water",
+      "obtainability": "Hard to get"
+     },
+     {
+      "name": "Jeburst",
+      "role": "Breaker",
+      "element": "Water",
+      "obtainability": "Moderate"
+     },
+     {
+      "name": "Piopiota",
+      "role": "Support",
+      "element": "Water",
+      "obtainability": "Hard to get"
+     },
+     {
+      "name": "Tempelody",
+      "role": "Regen",
+      "element": "Water",
+      "obtainability": "Hard to get"
+     }
+    ],
+    "profile": {
+     "Damage": "Medium",
+     "Break": "High",
+     "Healing": "Low",
+     "Support": "High",
+     "Energy": "High"
+    },
+    "sharedWeakness": [
+     "Grass",
+     "Lightning",
+     "Ice"
+    ],
+    "pound": "No Pound skill for Tunneling foes"
+   },
+   {
+    "element": "Grass",
+    "members": [
+     {
+      "name": "Irisalis",
+      "role": "DPS",
+      "element": "Grass",
+      "obtainability": "Moderate"
+     },
+     {
+      "name": "Tuckin",
+      "role": "Breaker",
+      "element": "Grass",
+      "obtainability": "Moderate"
+     },
+     {
+      "name": "Somniwing",
+      "role": "Regen",
+      "element": "Grass/Wind",
+      "obtainability": "Moderate"
+     },
+     {
+      "name": "Leafy",
+      "role": "Regen",
+      "element": "Grass/Water",
+      "obtainability": "Moderate"
+     }
+    ],
+    "profile": {
+     "Damage": "Medium",
+     "Break": "High",
+     "Healing": "Medium",
+     "Support": "Low",
+     "Energy": "High"
+    },
+    "sharedWeakness": [
+     "Fire",
+     "Lightning",
+     "Wind",
+     "Dark"
+    ],
+    "pound": "No Pound skill for Tunneling foes"
+   },
+   {
+    "element": "Lightning",
+    "members": [
+     {
+      "name": "Fulmintis",
+      "role": "DPS",
+      "element": "Lightning",
+      "obtainability": "Hard to get"
+     },
+     {
+      "name": "Blazen",
+      "role": "Breaker",
+      "element": "Lightning",
+      "obtainability": "Moderate"
+     },
+     {
+      "name": "Luminelle",
+      "role": "Support",
+      "element": "Lightning",
+      "obtainability": "Hard to get"
+     },
+     {
+      "name": "Besauce",
+      "role": "Regen",
+      "element": "Lightning",
+      "obtainability": "Hard to get"
+     }
+    ],
+    "profile": {
+     "Damage": "Medium",
+     "Break": "High",
+     "Healing": "Medium",
+     "Support": "High",
+     "Energy": "High"
+    },
+    "sharedWeakness": [
+     "Ice",
+     "Dark"
+    ],
+    "pound": "No Pound skill for Tunneling foes"
+   },
+   {
+    "element": "Ice",
+    "members": [
+     {
+      "name": "Frostwingel",
+      "role": "DPS",
+      "element": "Ice",
+      "obtainability": "Hard to get"
+     },
+     {
+      "name": "Malevsera",
+      "role": "Breaker",
+      "element": "Ice",
+      "obtainability": "Moderate"
+     },
+     {
+      "name": "Conchkid",
+      "role": "Support",
+      "element": "Ice",
+      "obtainability": "Hard to get"
+     },
+     {
+      "name": "Wavwal",
+      "role": "Regen",
+      "element": "Ice",
+      "obtainability": "Moderate"
+     }
+    ],
+    "profile": {
+     "Damage": "Medium",
+     "Break": "High",
+     "Healing": "Low",
+     "Support": "High",
+     "Energy": "High"
+    },
+    "sharedWeakness": [
+     "Fire",
+     "Earth"
+    ],
+    "pound": "No Pound skill for Tunneling foes"
+   },
+   {
+    "element": "Earth",
+    "members": [
+     {
+      "name": "Jartillary",
+      "role": "DPS",
+      "element": "Earth",
+      "obtainability": "Hard to get"
+     },
+     {
+      "name": "Stashix",
+      "role": "Breaker",
+      "element": "Earth",
+      "obtainability": "Hard to get"
+     },
+     {
+      "name": "Jargoyle",
+      "role": "Support",
+      "element": "Earth",
+      "obtainability": "Moderate"
+     }
+    ],
+    "profile": {
+     "Damage": "Medium",
+     "Break": "High",
+     "Healing": "Low",
+     "Support": "High",
+     "Energy": "Medium"
+    },
+    "sharedWeakness": [
+     "Water",
+     "Grass"
+    ],
+    "pound": "Has a Pound skill for Tunneling foes"
+   },
+   {
+    "element": "Wind",
+    "members": [
+     {
+      "name": "Hypnyto",
+      "role": "DPS",
+      "element": "Wind",
+      "obtainability": "Hard to get"
+     },
+     {
+      "name": "Helgon",
+      "role": "Breaker",
+      "element": "Wind",
+      "obtainability": "Moderate"
+     },
+     {
+      "name": "Tromber",
+      "role": "Support",
+      "element": "Wind",
+      "obtainability": "Moderate"
+     },
+     {
+      "name": "Mesmerowl",
+      "role": "Regen",
+      "element": "Wind",
+      "obtainability": "Moderate"
+     }
+    ],
+    "profile": {
+     "Damage": "Medium",
+     "Break": "High",
+     "Healing": "Low",
+     "Support": "High",
+     "Energy": "High"
+    },
+    "sharedWeakness": [
+     "Lightning",
+     "Light"
+    ],
+    "pound": "No Pound skill for Tunneling foes"
+   },
+   {
+    "element": "Dark",
+    "members": [
+     {
+      "name": "Stellarys",
+      "role": "DPS",
+      "element": "Dark",
+      "obtainability": "Moderate"
+     },
+     {
+      "name": "Ekrim",
+      "role": "Breaker",
+      "element": "Dark",
+      "obtainability": "Moderate"
+     },
+     {
+      "name": "Dreaple",
+      "role": "Support",
+      "element": "Dark",
+      "obtainability": "Moderate"
+     },
+     {
+      "name": "Pouchwisp",
+      "role": "Regen",
+      "element": "Dark",
+      "obtainability": "Moderate"
+     }
+    ],
+    "profile": {
+     "Damage": "Medium",
+     "Break": "High",
+     "Healing": "Low",
+     "Support": "High",
+     "Energy": "High"
+    },
+    "sharedWeakness": [
+     "Wind",
+     "Light"
+    ],
+    "pound": "No Pound skill for Tunneling foes"
+   }
+  ],
+  "tierList": {
+   "best": [
+    {
+     "role": "DPS",
+     "tier": "S",
+     "name": "Pawney",
+     "why": "Top 2% for ATK and top 1% for ultimate among ranked Aniimo. The game itself recommends it for its element and role.",
+     "howToGet": "Evolves from Helmut · Hard to get"
+    },
+    {
+     "role": "Breaker",
+     "tier": "S",
+     "name": "Jabster",
+     "why": "Top 2% for BREAK and top 6% for BREAK damage among ranked Aniimo. The game itself recommends it for its element and role.",
+     "howToGet": "Wild in Wildwater Gorge, Lv 56–58 · Moderate"
+    },
+    {
+     "role": "Support",
+     "tier": "S",
+     "name": "Tromber",
+     "why": "Top 10% for team effects and top 5% for HP among ranked Aniimo. The game itself recommends it for its element and role.",
+     "howToGet": "Wild in The Argent Strait, Lv 28–32 · Moderate"
+    },
+    {
+     "role": "Healer",
+     "tier": "S",
+     "name": "Gracewing",
+     "why": "Top 1% for team effects and top 9% for HP among ranked Aniimo. The game itself recommends it for its element and role.",
+     "howToGet": "Wild in Sea of Flowers, Lv 19–28 · Moderate"
+    },
+    {
+     "role": "Regen",
+     "tier": "S",
+     "name": "Erlath",
+     "why": "Top 4% for REGEN and top 3% for team effects among ranked Aniimo. The game itself recommends it for its element and role.",
+     "howToGet": "Wild in Tideblossom Coast, Lv 51–56 · Moderate"
+    }
+   ],
+   "roles": {
+    "DPS": {
+     "S": [
+      {
+       "name": "Pawney",
+       "gamePick": true,
+       "note": "Ultimate: Ironclad Armament (220 power)"
+      },
+      {
+       "name": "Frostwingel",
+       "gamePick": true,
+       "note": "Ultimate: Biting Squall (170 power)"
+      },
+      {
+       "name": "Stellarys",
+       "gamePick": true,
+       "note": "Ultimate: Comet Aureus (166 power)"
+      },
+      {
+       "name": "Hypnyto",
+       "gamePick": true,
+       "note": "Ultimate: Bewinged Kaleido-Eye (165 power)"
+      },
+      {
+       "name": "Gachapus",
+       "gamePick": true,
+       "note": "Ultimate: Super Jackpot (165 power)"
+      },
+      {
+       "name": "Waleetle",
+       "gamePick": true,
+       "note": "Ultimate: Mudwheel Ashburst (195 power)"
+      },
+      {
+       "name": "Thornblade",
+       "gamePick": true,
+       "note": "Ultimate: Elegant Waltz (172 power)"
+      }
+     ],
+     "A": [
+      {
+       "name": "Scorchhowl",
+       "gamePick": true,
+       "note": "Ultimate: Falling Star (170 power)"
+      },
+      {
+       "name": "Hoptail",
+       "gamePick": true,
+       "note": "Ultimate: Bouncy (168 power)"
+      },
+      {
+       "name": "Ignitis",
+       "gamePick": true,
+       "note": "Ultimate: Dimension Rupture (170 power)"
+      },
+      {
+       "name": "Whirlbite",
+       "gamePick": true,
+       "note": "Ultimate: Hunter’s Feast (167 power)"
+      },
+      {
+       "name": "Sherro",
+       "gamePick": true,
+       "note": "Ultimate: Torrent Blade (160 power)"
+      },
+      {
+       "name": "Cornet",
+       "gamePick": true,
+       "note": "Ultimate: Avian Harmony Ensemble (179 power)"
+      },
+      {
+       "name": "Infergon",
+       "gamePick": true,
+       "note": "Ultimate: Hot Breath (168 power)"
+      },
+      {
+       "name": "Irisalis",
+       "gamePick": true,
+       "note": "Ultimate: Florae Descent (240 power)"
+      },
+      {
+       "name": "Fulmintis",
+       "gamePick": true,
+       "note": "Ultimate: Thunder Lance (180 power)"
+      },
+      {
+       "name": "Glynsera",
+       "gamePick": true,
+       "note": "Ultimate: Ice Tornado (155 power)"
+      }
+     ],
+     "B": [
+      {
+       "name": "Tempestra",
+       "gamePick": true
+      },
+      {
+       "name": "Irisal",
+       "gamePick": true
+      },
+      {
+       "name": "Jartillary",
+       "gamePick": true
+      },
+      {
+       "name": "Grizbo",
+       "gamePick": true
+      },
+      {
+       "name": "Fenmane",
+       "gamePick": true
+      },
+      {
+       "name": "Soleon",
+       "gamePick": false
+      },
+      {
+       "name": "Fennelun",
+       "gamePick": false
+      },
+      {
+       "name": "Lunara",
+       "gamePick": false
+      },
+      {
+       "name": "Helion",
+       "gamePick": false
+      },
+      {
+       "name": "Sheldon",
+       "gamePick": false
+      },
+      {
+       "name": "Wisptis",
+       "gamePick": false
+      },
+      {
+       "name": "Budsquire",
+       "gamePick": false
+      }
+     ],
+     "C": [
+      {
+       "name": "Celestis",
+       "gamePick": false
+      },
+      {
+       "name": "Flameruff",
+       "gamePick": false
+      },
+      {
+       "name": "Baleetle",
+       "gamePick": false
+      },
+      {
+       "name": "Saws",
+       "gamePick": false
+      },
+      {
+       "name": "Popapus",
+       "gamePick": false
+      },
+      {
+       "name": "Fenrier",
+       "gamePick": false
+      },
+      {
+       "name": "Shelly",
+       "gamePick": false
+      },
+      {
+       "name": "Iris",
+       "gamePick": false
+      },
+      {
+       "name": "Emberpup",
+       "gamePick": false
+      },
+      {
+       "name": "Bonesky",
+       "gamePick": false
+      },
+      {
+       "name": "Fentuft",
+       "gamePick": false
+      },
+      {
+       "name": "Cubbo",
+       "gamePick": false
+      }
+     ]
+    },
+    "Breaker": {
+     "S": [
+      {
+       "name": "Jabster",
+       "gamePick": true,
+       "note": "123 BREAK damage from its skills"
+      },
+      {
+       "name": "Pomawk",
+       "gamePick": true,
+       "note": "92 BREAK damage from its skills"
+      },
+      {
+       "name": "Inferlupa",
+       "gamePick": true,
+       "note": "94 BREAK damage from its skills"
+      },
+      {
+       "name": "Magmarex",
+       "gamePick": true,
+       "note": "118 BREAK damage from its skills"
+      },
+      {
+       "name": "Minespine",
+       "gamePick": true,
+       "note": "89 BREAK damage from its skills"
+      },
+      {
+       "name": "Rookey",
+       "gamePick": true,
+       "note": "83 BREAK damage from its skills"
+      },
+      {
+       "name": "Scrubbit",
+       "gamePick": true,
+       "note": "77 BREAK damage from its skills"
+      }
+     ],
+     "A": [
+      {
+       "name": "Squashel",
+       "gamePick": true,
+       "note": "82 BREAK damage from its skills"
+      },
+      {
+       "name": "Panpanta",
+       "gamePick": true,
+       "note": "132 BREAK damage from its skills"
+      },
+      {
+       "name": "Ekrim",
+       "gamePick": true,
+       "note": "63 BREAK damage from its skills"
+      },
+      {
+       "name": "Geoclaw",
+       "gamePick": true,
+       "note": "113 BREAK damage from its skills"
+      },
+      {
+       "name": "Helgon",
+       "gamePick": true,
+       "note": "92 BREAK damage from its skills"
+      },
+      {
+       "name": "Blazen",
+       "gamePick": true,
+       "note": "67 BREAK damage from its skills"
+      },
+      {
+       "name": "Buffby",
+       "gamePick": true,
+       "note": "72 BREAK damage from its skills"
+      },
+      {
+       "name": "Malevsera",
+       "gamePick": true,
+       "note": "56 BREAK damage from its skills"
+      },
+      {
+       "name": "Shrubclaw",
+       "gamePick": true,
+       "note": "73 BREAK damage from its skills"
+      },
+      {
+       "name": "Stromp",
+       "gamePick": true,
+       "note": "59 BREAK damage from its skills"
+      }
+     ],
+     "B": [
+      {
+       "name": "Tubster",
+       "gamePick": true
+      },
+      {
+       "name": "Stashix",
+       "gamePick": true
+      },
+      {
+       "name": "Tuckin",
+       "gamePick": true
+      },
+      {
+       "name": "Jaguaraun",
+       "gamePick": false
+      },
+      {
+       "name": "Jeburst",
+       "gamePick": true
+      },
+      {
+       "name": "Popota",
+       "gamePick": false
+      },
+      {
+       "name": "Prawnch",
+       "gamePick": false
+      },
+      {
+       "name": "Pomegg",
+       "gamePick": false
+      },
+      {
+       "name": "Lavazar",
+       "gamePick": false
+      },
+      {
+       "name": "Susuta",
+       "gamePick": false
+      },
+      {
+       "name": "Geodeback",
+       "gamePick": false
+      },
+      {
+       "name": "Helmwhelp",
+       "gamePick": false
+      }
+     ],
+     "C": [
+      {
+       "name": "Bolty",
+       "gamePick": false
+      },
+      {
+       "name": "Tressix",
+       "gamePick": false
+      },
+      {
+       "name": "Jawling",
+       "gamePick": false
+      },
+      {
+       "name": "Budclaw",
+       "gamePick": false
+      },
+      {
+       "name": "Squarrel",
+       "gamePick": false
+      },
+      {
+       "name": "Pebbling",
+       "gamePick": false
+      },
+      {
+       "name": "Hummin",
+       "gamePick": false
+      },
+      {
+       "name": "Puffby",
+       "gamePick": false
+      },
+      {
+       "name": "Lilipole",
+       "gamePick": false
+      },
+      {
+       "name": "Jeglid",
+       "gamePick": false
+      },
+      {
+       "name": "Malangel",
+       "gamePick": false
+      },
+      {
+       "name": "Helmut",
+       "gamePick": false
+      }
+     ]
+    },
+    "Support": {
+     "S": [
+      {
+       "name": "Tromber",
+       "gamePick": true,
+       "note": "2 team-effect skills"
+      },
+      {
+       "name": "Luminelle",
+       "gamePick": true,
+       "note": "3 team-effect skills"
+      },
+      {
+       "name": "Piopiota",
+       "gamePick": true,
+       "note": "2 team-effect skills"
+      },
+      {
+       "name": "Jargoyle",
+       "gamePick": true,
+       "note": "1 team-effect skill"
+      },
+      {
+       "name": "Turbo",
+       "gamePick": true,
+       "note": "3 team-effect skills"
+      }
+     ],
+     "A": [
+      {
+       "name": "Conchkid",
+       "gamePick": true,
+       "note": "2 team-effect skills"
+      },
+      {
+       "name": "Streap",
+       "gamePick": true,
+       "note": "1 team-effect skill"
+      },
+      {
+       "name": "Dreaple",
+       "gamePick": true,
+       "note": "2 team-effect skills"
+      },
+      {
+       "name": "Dazmand",
+       "gamePick": true,
+       "note": "1 team-effect skill"
+      },
+      {
+       "name": "Crocobask",
+       "gamePick": true,
+       "note": "1 team-effect skill"
+      },
+      {
+       "name": "Fragrancier",
+       "gamePick": true,
+       "note": "3 team-effect skills"
+      },
+      {
+       "name": "Eklue",
+       "gamePick": true,
+       "note": "1 team-effect skill"
+      }
+     ],
+     "B": [
+      {
+       "name": "Sugartini",
+       "gamePick": true
+      },
+      {
+       "name": "Sparkelf",
+       "gamePick": false
+      },
+      {
+       "name": "Dewple",
+       "gamePick": true
+      },
+      {
+       "name": "Bouldus",
+       "gamePick": true
+      },
+      {
+       "name": "Bailite",
+       "gamePick": true
+      },
+      {
+       "name": "Melloblum",
+       "gamePick": true
+      },
+      {
+       "name": "Veilfloat",
+       "gamePick": false
+      },
+      {
+       "name": "Nimbi",
+       "gamePick": false
+      },
+      {
+       "name": "Dewy",
+       "gamePick": false
+      }
+     ],
+     "C": [
+      {
+       "name": "Stroop",
+       "gamePick": false
+      },
+      {
+       "name": "Chirpi",
+       "gamePick": false
+      },
+      {
+       "name": "Bulbly",
+       "gamePick": false
+      },
+      {
+       "name": "Salabask",
+       "gamePick": false
+      },
+      {
+       "name": "Cozite",
+       "gamePick": false
+      },
+      {
+       "name": "Jarley",
+       "gamePick": false
+      },
+      {
+       "name": "Dewlop",
+       "gamePick": false
+      },
+      {
+       "name": "Eko",
+       "gamePick": false
+      }
+     ]
+    },
+    "Healer": {
+     "S": [
+      {
+       "name": "Gracewing",
+       "gamePick": true,
+       "note": "5 team-effect skills"
+      },
+      {
+       "name": "Glameep",
+       "gamePick": true,
+       "note": "5 team-effect skills"
+      }
+     ],
+     "A": [
+      {
+       "name": "Glacy",
+       "gamePick": true,
+       "note": "2 team-effect skills"
+      }
+     ],
+     "B": [
+      {
+       "name": "Pranky",
+       "gamePick": false
+      },
+      {
+       "name": "Bubbeep",
+       "gamePick": false
+      }
+     ],
+     "C": [
+      {
+       "name": "Flutternym",
+       "gamePick": false
+      },
+      {
+       "name": "Skippy",
+       "gamePick": false
+      }
+     ]
+    },
+    "Regen": {
+     "S": [
+      {
+       "name": "Erlath",
+       "gamePick": true,
+       "note": "3 team-effect skills"
+      },
+      {
+       "name": "Somniwing",
+       "gamePick": true,
+       "note": "2 team-effect skills"
+      },
+      {
+       "name": "Wavwal",
+       "gamePick": true,
+       "note": "2 team-effect skills"
+      },
+      {
+       "name": "Leafy",
+       "gamePick": true,
+       "note": "2 team-effect skills"
+      }
+     ],
+     "A": [
+      {
+       "name": "Hexxin",
+       "gamePick": true,
+       "note": "1 team-effect skill"
+      },
+      {
+       "name": "Tempelody",
+       "gamePick": true,
+       "note": "2 team-effect skills"
+      },
+      {
+       "name": "Royalby",
+       "gamePick": true,
+       "note": "2 team-effect skills"
+      },
+      {
+       "name": "Mesmerowl",
+       "gamePick": true,
+       "note": "2 team-effect skills"
+      },
+      {
+       "name": "Sugarslime",
+       "gamePick": true,
+       "note": "2 team-effect skills"
+      }
+     ],
+     "B": [
+      {
+       "name": "Pouchwisp",
+       "gamePick": true
+      },
+      {
+       "name": "Flamerion",
+       "gamePick": true
+      },
+      {
+       "name": "Besauce",
+       "gamePick": true
+      },
+      {
+       "name": "Coraliz",
+       "gamePick": false
+      },
+      {
+       "name": "Fahloo",
+       "gamePick": false
+      },
+      {
+       "name": "Sugarfish",
+       "gamePick": false
+      }
+     ],
+     "C": [
+      {
+       "name": "Cheekie",
+       "gamePick": false
+      },
+      {
+       "name": "Hypnowl",
+       "gamePick": false
+      },
+      {
+       "name": "Tempecho",
+       "gamePick": false
+      },
+      {
+       "name": "Sparki",
+       "gamePick": false
+      },
+      {
+       "name": "Reefish",
+       "gamePick": false
+      },
+      {
+       "name": "Coinwisp",
+       "gamePick": true
+      }
+     ]
+    }
+   }
+  }
+ }
+}
