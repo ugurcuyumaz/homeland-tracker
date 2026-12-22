@@ -29,11 +29,27 @@ Each Aniimo's own suggested team is in [ANIIMO_ENCYCLOPEDIA.md](ANIIMO_ENCYCLOPE
 | Mid game, Dark | Rookey, Fragrancier, Stellarys, Hexxin | Debuffs and burst; Stellarys has some of the highest endgame damage |
 | Mid game, Electric | Fenmane, Luminelle, Dazmand, Glacy | Two supports boost Electric damage, Glacy heals |
 | Endgame, Electric | Blazen, Luminelle, Fulmintis, Turbo | Blazen breaks at the start of the fight; no healer, for experienced players |
-| Boss | Dreaple, Fragrancier, Inferlupa, Casquipreux | Damage multipliers stack, the boss drops fast |
+| Boss | Dreaple, Fragrancier, Inferlupa, Pawney | Damage multipliers stack, the boss drops fast |
 | Egg Heist | Lunara, Rookey, Turbo, Somniwing | Lunara is the main DPS, the supports keep her alive |
 | Egg Heist | Irisalis + 2 Regen (Leafy, Somniwing, Besauce) + Melloblum or Glacy | Irisalis burns a lot of energy, two Regens cover it |
 | Egg Heist | Hexxin + Glacy + Somniwing/Besauce/Gracewing + Panpanta | Black Hole pulls enemies together and locks them |
 | Egg Heist | Stellarys + Glacy/Tubster + Fragrancier + Somniwing/Besauce | Safe ranged damage, Fragrancier gives a shield and a Dark damage boost |
+
+### Teams that several guides agree on
+
+Compared on 23 December 2026. All four guides date from September 2026, before Season 2, so check newer Aniimo against the tier list above.
+
+| Team | Members | Recommended by |
+| --- | --- | --- |
+| Lightning burst, no healer | Blazen, Fulmintis, Luminelle, Turbo | AllThings.How, GAMES.GG, FandomWire, TopUpLive |
+| Triple Fire | Infergon, Flamerion, Magmarex, Glacy | AllThings.How, FandomWire, TopUpLive |
+| Dark mark and burst | Rookey, Fragrancier, Stellarys + Hexxin | FandomWire, TopUpLive |
+| Dark mark and burst | Rookey, Fragrancier, Stellarys + Witchin | AllThings.How, GAMES.GG |
+| Dark boss burst | Dreaple, Fragrancier, Inferlupa, Pawney | AllThings.How, GAMES.GG |
+| Blossom Clone (Grass) | Irisalis, Rookey, Glacy, Somniwing | AllThings.How, FandomWire |
+| Water | Sherro, Panpanta, Glacy + Erlath or Piopiota | FandomWire (Erlath), GAMES.GG (Piopiota, Prismana Glacy) |
+
+Missing a member? Its pre-evolution can hold the slot while you level it; [ANIIMO_ENCYCLOPEDIA.md](ANIIMO_ENCYCLOPEDIA.md) lists each evolution.
 
 ## How the 10 December update affects teams
 
@@ -55,4 +71,4 @@ These Aniimo are valuable both in battle and in Homeland; before making one a wo
 
 Catching a second copy of the same species for Homeland beats turning your battle copy into a worker.
 
-Sources: [aniimotools tier list](https://aniimotools.dev/tier-list/) · [Mobi.gg best teams](https://mobi.gg/en/tips/aniimo-best-teams/) · [Egg Heist teams](https://selphie1999gaming.com/game-guides/aniimo/best-aniimo-egg-heist-teams-to-build/) · [10 December update](https://wikily.gg/aniimo/patches/season-2-echoes-of-the-singing-sea-part-i-december-10-update-notice) · [metabot.gg Homeland workers](https://metabot.gg/en/aniimo/guides/homeland)
+Sources: [AllThings.How](https://allthings.how/aniimo-1-0-best-teams-s-tier-squads-and-play-orders/) · [GAMES.GG](https://games.gg/aniimo/guides/aniimo-best-teams/) · [FandomWire](https://fandomwire.com/best-teams-to-use-in-aniimo/) · [TopUpLive](https://www.topuplive.com/news/aniimo-best-team.html) · [aniimotools tier list](https://aniimotools.dev/tier-list/) · [Mobi.gg best teams](https://mobi.gg/en/tips/aniimo-best-teams/) · [Egg Heist teams](https://selphie1999gaming.com/game-guides/aniimo/best-aniimo-egg-heist-teams-to-build/) · [10 December update](https://wikily.gg/aniimo/patches/season-2-echoes-of-the-singing-sea-part-i-december-10-update-notice) · [metabot.gg Homeland workers](https://metabot.gg/en/aniimo/guides/homeland)

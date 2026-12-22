@@ -25,7 +25,7 @@ Open **Aniimo Management** and the **Aniimo Warehouse** and write one entry per 
 
 Also fill in:
 - `teams.count`: how many battle teams to build; `teams.keep`: teams you want kept exactly, as lists of ids.
-- `farm.jobs`: the jobs your current production needs at the same time (facility, job, level). Climate units, the Sunlamp and the generator take a dedicated copy; roaming jobs such as planting, watering and hauling can share one.
+- `farm.jobs`: the jobs your current production needs at the same time (facility, job, level). For a Leisure facility add `product` (for example `{ "facility": "Nimbus Bed", "product": "Petals", "ability": "Leisure", "level": 3 }`), because each product accepts [one Aniimo family](HOMELAND_RECIPES.md#facilities-that-accept-one-aniimo-family). Climate units, the Sunlamp and the generator take a dedicated copy; roaming jobs such as planting, watering and hauling can share one.
 - `homebuilding`: resident slots, Wishstar Jar capacity and how often you collect.
 - `warehouseCapacity`, `keepPerSpecies` (spare copies to keep per species and form, default 1) and `activeQuests` (names from your quest log).
 

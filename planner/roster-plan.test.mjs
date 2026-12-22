@@ -1,7 +1,8 @@
+import { loadCatalog } from './catalog.mjs';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { planRoster, loadSpecies, enrich, buildCrew, releaseList, report } from './roster-plan.mjs';
+import { planRoster, loadSpecies, enrich, buildCrew, jobFamily, releaseList, report } from './roster-plan.mjs';
 
 const species = loadSpecies();
 const example = JSON.parse(readFileSync(new URL('./roster-example.json', import.meta.url), 'utf8'));
@@ -94,4 +95,21 @@ test('movePasses orders release first and lists each pass box by box', async () 
   assert.deepEqual(passes[1].moves.map((m) => m.id), ['b', 'a']);
   assert.equal(passes[1].boxes, 2);
   assert.match(passes[0].hint, /Manage/);
+});
+
+test('Leisure facilities only take a worker from the family their product needs', () => {
+  const { recipes } = loadCatalog();
+  assert.equal(jobFamily({ facility: 'Starfall Hammock', product: 'Star' }, recipes), 'Celestis');
+  assert.equal(jobFamily({ facility: 'Nimbus Bed', product: 'Petals' }, recipes), 'Iris');
+  assert.equal(jobFamily({ facility: 'Dewy House' }, recipes), 'Dewy', 'one family for every product');
+  assert.equal(jobFamily({ facility: 'Farmland' }, recipes), null);
+  assert.throws(() => jobFamily({ facility: 'Nimbus Bed' }, recipes), /set "product"/);
+  assert.throws(() => jobFamily({ facility: 'Nimbus Bed', product: 'Star' }, recipes), /set "product"/);
+
+  const aniimo = [{ id: 'turbo', species: 'Turbo', cp: 100 }, { id: 'star', species: 'Stellarys', cp: 900 }];
+  const farm = { jobs: [{ facility: 'Starfall Hammock', product: 'Star', ability: 'Leisure', level: 3 }] };
+  const plan = planRoster({ aniimo, teams: { count: 0 }, farm }, species);
+  assert.deepEqual(plan.farm.crew.map((c) => c.id), ['star'], 'the weaker Turbo has Leisure 3 but the wrong family');
+  const short = planRoster({ aniimo: aniimo.slice(0, 1), teams: { count: 0 }, farm }, species);
+  assert.match(report(short), /MISSING: Starfall Hammock needs Leisure 3 from the Celestis family/);
 });

@@ -18,7 +18,7 @@ Community reference. If the live screen disagrees, the live screen wins. Sources
 - A facility in electric mode must touch a purple tile (generator or Crackle Power Pole). In the catalog, electric time is shorter than worker time (for example Cranberry Chocolate 405 s with a worker, 270 s electric).
 
 ## Storage and hauling
-- A Storage Unit lets a Hauling worker carry full facility output to Home storage. No storage, no hauling. Its range is not published. Put storage next to processing facilities and on your walking path. This account has 6/6.
+- A Storage Unit lets a Hauling worker carry full facility output to Home storage. No storage, no hauling. Its range is not published. Put storage next to processing facilities and on your walking path.
 
 ## Checking the layout
 - Turn on the range layer with Build → Settings → **Displayed Range**. Check the near and far edge of a plot before planting a block.

@@ -1,6 +1,6 @@
 # Daily, weekly and endgame to-do list · Season 2, December 2026
 
-Written by hand from the [MetaBot.GG daily and weekly checklist](https://metabot.gg/en/aniimo/guides/daily-weekly-checklist) and [endgame guide](https://metabot.gg/en/aniimo/guides/endgame) (game build 1.0.4168523). The reset time is not in the game files; use the in-game countdown.
+Written by hand from the [MetaBot.GG daily and weekly checklist](https://metabot.gg/en/aniimo/guides/daily-weekly-checklist) and [endgame guide](https://metabot.gg/en/aniimo/guides/endgame) (game build 1.0.4168523). The reset time is not in the game files. A Europe-server player reports 05:00 in Madrid in winter (04:00 UTC); on other servers, use the in-game countdown.
 
 ## Every day, 5 minutes
 

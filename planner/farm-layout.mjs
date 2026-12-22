@@ -5,14 +5,16 @@
 // Output: placements, a per-bed climate check, an ASCII map and an optional SVG.
 //
 // Footprints and range are inputs because the game does not publish tile sizes. The default
-// range is the published 9 x 9 square around a climate unit. Measure footprints on the Build
-// grid (F2 grid display, F3 snapping) and put them in the input before trusting a layout.
+// range is the published 9 x 9 square around a climate unit. The Farmland and Woodland defaults
+// were estimated from plot-map screenshots (a plot is about 20 x 20 tiles) and can be off by a
+// tile; the unit and storage sizes are placeholders. Check them on the Build grid (F2 grid
+// display, F3 snapping) before trusting a layout.
 import { writeFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { chooseRecipe, climateSpeed, loadCatalog, readJson } from './catalog.mjs';
 
 export const defaultFootprints = {
-  Farmland: [3, 3], Woodland: [3, 3], 'Heat Furnace': [2, 2], 'Cooling Unit': [2, 2],
+  Farmland: [2, 2], Woodland: [4, 4], 'Heat Furnace': [2, 2], 'Cooling Unit': [2, 2],
   Sunlamp: [1, 1], 'Storage Unit': [2, 2],
 };
 
@@ -35,7 +37,7 @@ function needsFor(catalog, bed, options) {
   }
   const recipe = chooseRecipe(catalog, bed.crop, options);
   if (!recipe) throw new Error('No Farmland or Woodland recipe found for ' + bed.crop);
-  return { temperature: recipe.temperature ?? null, light: recipe.light === 'zorunlu', recipe };
+  return { temperature: recipe.temperature ?? null, light: recipe.light === 'required', recipe };
 }
 
 class Grid {
@@ -276,7 +278,7 @@ export function checkLayout(layout) {
     const mixed = temps.size > 1;
     const temperature = mixed ? null : [...temps][0] ?? 0;
     const needs = bed.needs ?? { temperature: bed.temperature ?? null, light: Boolean(bed.light) };
-    const speed = climateSpeed({ temperature: needs.temperature, light: needs.light ? 'zorunlu' : null, outputs: [{ name: bed.crop }] }, { temperature: temperature ?? 0, light });
+    const speed = climateSpeed({ temperature: needs.temperature, light: needs.light ? 'required' : null, outputs: [{ name: bed.crop }] }, { temperature: temperature ?? 0, light });
     if (mixed) problems.push(label(bed) + ' is inside two different temperature ranges; read its panel.');
     if (speed < 1) problems.push(label(bed) + ' runs at ' + Math.round(speed * 100) + '% (needs ' + needText(needs) + ').');
     return { crop: bed.crop, x: bed.x, y: bed.y, plot: bed.plot ?? null, gets: { temperature, light }, speed };

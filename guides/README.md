@@ -11,11 +11,12 @@
 | [REGIONS.md](REGIONS.md) | Level band and contents of 24 regions, and 125 Aniimo that need weather, night or a quest |
 | [ROSTER_PLAN.md](ROSTER_PLAN.md) | Deciding teams, the smallest farm crew, Wishstar residents, the Warehouse and what to release from your own roster |
 | [SETUP_FROM_SCRATCH.md](SETUP_FROM_SCRATCH.md) | Building or rebuilding Homeland: RV order, land, production chain, workers, selling |
+| [HOMELAND_RECIPES.md](HOMELAND_RECIPES.md) | All 263 Homeland recipes by facility, unlock levels, and which Aniimo family each Leisure facility accepts |
 | [FARMLAND_GUIDE.md](FARMLAND_GUIDE.md) | Reading the Farmland cycle, picking recipes, season seed budget |
 | [FARM_STAFFING_PLAN.md](FARM_STAFFING_PLAN.md) | Smallest worker crew and Wishstar |
 | [Climate and layout rules](../planner/sources/HOMELAND-CLIMATE-AND-LAYOUT.md) | Heat Furnace, Cooling Unit, Sunlamp, power and storage rules |
 
-QUESTS, ANIIMO_ENCYCLOPEDIA, TEAMS_AND_TIERS, BOSSES and REGIONS are generated from the database in `db/data/`. Instead of editing them by hand, update the data: `node db/crawl.mjs` (fetches new pages from MetaBot.GG), then `node db/build-guides.mjs`.
+QUESTS, ANIIMO_ENCYCLOPEDIA, TEAMS_AND_TIERS, BOSSES and REGIONS are generated from the database in `db/data/`. Instead of editing them by hand, update the data: `node db/crawl.mjs` (fetches new pages from MetaBot.GG), then `node db/build-guides.mjs`. HOMELAND_RECIPES is generated from the recipe catalog with `node planner/build-recipe-guide.mjs`.
 
 Quick search: `node db/search.mjs aniimo Stellarys`, `node db/search.mjs quest godo`, `node db/search.mjs boss blazen`, `node db/search.mjs region "Nimbus Fields"`, `node db/search.mjs team Fire`, `node db/search.mjs counter Fire`.
 
