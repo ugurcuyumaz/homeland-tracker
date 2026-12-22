@@ -26,7 +26,7 @@ test('climate speed follows the published 80% / 50% / no-light rules', () => {
   const grapes = chooseRecipe(catalog, 'Grapes', {});
   assert.equal(climateSpeed(grapes, {}), 0);
   assert.equal(climateSpeed(grapes, { light: true }), 1);
-  assert.equal(climateSpeed({ light: 'zorunlu', outputs: [{ name: 'Frostpine Needles' }] }, {}), 0.8);
+  assert.equal(climateSpeed({ light: 'required', outputs: [{ name: 'Frostpine Needles' }] }, {}), 0.8);
 });
 
 test('recipe choice respects facility level and module gates', () => {

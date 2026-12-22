@@ -1,4 +1,4 @@
-// Co-op sale advice with the account's standing rules:
+// Co-op sale advice with these standing rules:
 // 1. Never sell raw materials (seeds, crops, ore, water, family products).
 // 2. Never sell anything that is an input to another recipe.
 // 3. Keep at least `reserve` (default 50) of every sellable item for daily orders.

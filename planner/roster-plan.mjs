@@ -7,9 +7,11 @@
 // comes from db/data/aniimo.json.
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { loadCatalog } from './catalog.mjs';
 
 const dbPath = fileURLToPath(new URL('../db/data/aniimo.json', import.meta.url));
 const questPath = fileURLToPath(new URL('../db/data/quests.json', import.meta.url));
+const referencePath = fileURLToPath(new URL('./aniimo-reference.json', import.meta.url));
 const TIER = { S: 4, A: 3, B: 2, C: 1, D: 0 };
 const JOB_ALIAS = { carry: 'Hauling', hauling: 'Hauling' };
 const norm = (s) => String(s ?? '').trim().toLowerCase();
@@ -19,7 +21,22 @@ const RARE = /prismana|sparkling|alpha|legendary|keepsake/i;
 
 export function loadSpecies(path = dbPath) {
   const data = JSON.parse(readFileSync(path, 'utf8')).data;
-  return new Map(data.map((c) => [norm(c.name), c]));
+  const family = new Map(JSON.parse(readFileSync(referencePath, 'utf8')).forms.map((f) => [norm(f.name), f.family]));
+  return new Map(data.map((c) => [norm(c.name), { ...c, family: family.get(norm(c.name)) ?? null }]));
+}
+
+// Leisure facilities accept one evolution family per product (Star: Celestis, Pearl: Shelly...).
+// Returns the family a job needs, or null when any family will do. A facility whose products need
+// different families must name the product, otherwise the plan could pick a worker that stands idle.
+export function jobFamily(job, recipes) {
+  if (job.family) return job.family;
+  const rows = recipes.filter((r) => norm(r.facility) === norm(job.facility) && r.family);
+  if (!rows.length) return null;
+  const hits = job.product ? rows.filter((r) => r.outputs.some((o) => norm(o.name) === norm(job.product))) : rows;
+  const families = [...new Set(hits.map((r) => r.family))];
+  if (families.length === 1) return families[0];
+  const products = [...new Set(rows.map((r) => r.outputs[0].name))].join(', ');
+  throw new Error(`${job.facility}: set "product" to one of ${products}; each needs its own Aniimo family`);
 }
 
 // One owned copy with species data filled in. Recorded values beat species defaults.
@@ -37,6 +54,7 @@ export function enrich(copy, species) {
     name: s.name,
     role: copy.role ?? s.role,
     elements: s.elements,
+    family: copy.family ?? s.family ?? null,
     tier: copy.tier ?? s.roleTier,
     jobs,
     jobsFromSpecies: !copy.jobs,
@@ -87,7 +105,7 @@ const DEDICATED = new Set(['heat furnace', 'cooling unit', 'sunlamp', 'crackle g
 export function buildCrew(copies, needs, used) {
   const open = needs.map((n, i) => ({ ...n, ability: jobName(n.ability), level: n.level ?? 1, key: i, dedicated: n.dedicated ?? DEDICATED.has(norm(n.facility)) }));
   const crew = [];
-  const fits = (c, n) => (c.jobs[n.ability] ?? 0) >= n.level;
+  const fits = (c, n) => (c.jobs[n.ability] ?? 0) >= n.level && (!n.family || norm(c.family) === norm(n.family));
   const coverOf = (c, left) => {
     const shared = [];
     const seen = new Set();
@@ -166,7 +184,9 @@ export function planRoster(input, species = loadSpecies()) {
     ids.add(c.id);
   }
   const { teams, used } = buildTeams(copies, input.teams);
-  const farm = buildCrew(copies, input.farm?.jobs ?? [], used);
+  const jobs = input.farm?.jobs ?? [];
+  const recipes = jobs.length ? loadCatalog().recipes : [];
+  const farm = buildCrew(copies, jobs.map((j) => ({ ...j, family: jobFamily(j, recipes) })), used);
   const home = buildResidents(copies, input.homebuilding, used);
   const release = releaseList(copies, used, input.keepPerSpecies ?? 1);
   const releasing = new Set(release.map((c) => c.id));
@@ -231,7 +251,7 @@ export function report(plan) {
   });
   lines.push(`Farm crew (${plan.farm.crew.length} Aniimo for ${plan.farm.needs.length} jobs):`);
   for (const c of plan.farm.crew) lines.push(`  ${label(c)} → ${plan.farm.needs.filter((n) => n.by === c.id).map((n) => `${n.facility ?? ''} ${n.ability} ${n.level}`.trim()).join(', ')}${c.jobsFromSpecies ? ' (job levels from species data; check this copy)' : ''}`);
-  for (const n of plan.farm.missing) lines.push(`  MISSING: ${n.facility ?? ''} needs ${n.ability} ${n.level}; no free copy has it`);
+  for (const n of plan.farm.missing) lines.push(`  MISSING: ${n.facility ?? ''} needs ${n.ability} ${n.level}${n.family ? ` from the ${n.family} family` : ''}; no free copy has it`);
   lines.push(`Homebuilding (${plan.home.residents.length}): ${plan.home.residents.map((c) => `${c.name} #${c.id} ${c.wishstarsPerDay}/day`).join('; ') || '—'} = ${plan.home.wishstarsPerDay} Wishstars/day${plan.home.jarTargetPerDay ? ` (jar fills at ${Math.round(plan.home.jarTargetPerDay)}/day)` : ''}`);
   lines.push(`Warehouse: ${plan.warehouse.length}${plan.warehouseCapacity !== null ? ` of ${plan.warehouseCapacity}` : ''}${plan.warehouseOverflow ? ` (OVER by ${plan.warehouseOverflow})` : ''}`);
   lines.push(`Release candidates (${plan.release.length}, weakest first; check each before releasing):`);

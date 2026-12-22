@@ -98,7 +98,7 @@ export function batchSeconds(recipe, { electric = false } = {}) {
 }
 
 // Speed multiplier from the climate a bed actually receives.
-// needs: recipe.temperature (-2..2 or null) and recipe.light ('zorunlu' or null).
+// needs: recipe.temperature (-2..2 or null) and recipe.light ('required' or null).
 // provided: { temperature: number|null, light: boolean }
 // Published rule: one step short = 80%, two steps short = 50%. A crop under the opposite
 // climate is treated as two steps short or worse (community observation), so it gets 50%.
@@ -112,7 +112,7 @@ export function climateSpeed(recipe, provided = {}) {
     const missing = opposite ? 2 : Math.max(0, Math.abs(need) - Math.abs(have));
     speed *= missing === 0 ? 1 : missing === 1 ? 0.8 : 0.5;
   }
-  if (recipe.light === 'zorunlu' && !provided.light) {
+  if (recipe.light === 'required' && !provided.light) {
     const name = recipe.outputs?.[0]?.name;
     speed *= slowWithoutLight.has(name) ? 0.8 : 0;
   }

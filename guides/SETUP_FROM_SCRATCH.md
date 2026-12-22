@@ -86,7 +86,8 @@ This ranking is one step deep: the product's value minus the sale value of its i
 
 ## 5. Workers
 
-- Recipes only need a level 1 job skill; higher levels add speed. Planting workload per minute: Lv1 60, Lv2 90, Lv3 120, Lv4 150.
+- Give each recipe a worker at its listed level (see [HOMELAND_RECIPES.md](HOMELAND_RECIPES.md)). Community guides say level 1 is enough and higher levels only add speed, but on a live RV18 farm Cocoa Powder (Wind 3) stalled until a Wind 3 worker was free. "No productivity" on a facility means no free worker fits.
+- Leisure facilities accept [one Aniimo family per product](HOMELAND_RECIPES.md#facilities-that-accept-one-aniimo-family). Never move the last worker of a family out of Production. Planting workload per minute: Lv1 60, Lv2 90, Lv3 120, Lv4 150.
 - Eight personality traits (Faithful, Instinctive, Nimble, Playful, Energetic, Judicious, Practical, Tenacious) give +20% output in a facility. Put an Aniimo whose element matches the facility there.
 - Hauling only starts once a facility's output box is full. Versatile workers with Hauling 3: Basic Shrubclaw (Earth 3, Grass 2), Basic Leafy (Grass 3, Water 2), Basic Glacy (Water 3, Ice 2).
 - Specialists: Irisalis and Somniwing Grass 4 and Leisure 4; Fragrancier Dark 3, Leisure 3, Perfumery 3; Blazen and Luminelle Lightning 3, Artisanship 3; Thornblade Grass 3, Artisanship 3; Flamerion Fire 3.

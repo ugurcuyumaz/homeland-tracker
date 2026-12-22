@@ -1,18 +1,18 @@
 {
   "notes": [
-    "Example only: plot sizes and footprints are placeholders until measured on the Build grid (F2 grid, F3 snapping).",
-    "Bed mix follows uretim-plani (16 Dec 2026): Strawberry and Cranberry under Cooling Units, Agave and Cocoa under Heat Furnaces, light crops under a Sunlamp.",
+    "Example only. Plots are 20 x 20 tiles and footprints use the defaults in farm-layout.mjs, both estimated from screenshots to about one tile; check them on the Build grid (F2 grid, F3 snapping).",
+    "Bed mix of an RV18 farm: Strawberry and Cranberry under Cooling Units, Agave and Cocoa under Heat Furnaces, light crops under a Sunlamp.",
     "Baby Ginger and Frostpine are event crops not in the recipe catalog, so their needs are written here."
   ],
   "range": 9,
   "gap": 0,
   "plots": [
-    { "id": "P1", "x": 0, "y": 0, "width": 24, "height": 24 },
-    { "id": "P2", "x": 24, "y": 0, "width": 24, "height": 24 },
-    { "id": "P5", "x": 0, "y": 24, "width": 24, "height": 24 }
+    { "id": "P1", "x": 0, "y": 0, "width": 20, "height": 20 },
+    { "id": "P2", "x": 20, "y": 0, "width": 20, "height": 20 },
+    { "id": "P5", "x": 0, "y": 20, "width": 20, "height": 20 }
   ],
   "blocked": [
-    { "label": "path", "x": 0, "y": 11, "width": 48, "height": 1 }
+    { "label": "path", "x": 0, "y": 11, "width": 40, "height": 1 }
   ],
   "units": { "Heat Furnace": 3, "Cooling Unit": 3, "Sunlamp": 2, "Storage Unit": 3 },
   "maxLevels": { "Farmland": 7, "Woodland": 6 },
