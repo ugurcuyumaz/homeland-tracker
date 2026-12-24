@@ -1,0 +1,15 @@
+{
+  "notes": [
+    "RV19 materials with made-up stock. Replace stock, machines and incomePerHour with your own numbers.",
+    "powerRate is the supply rate on the generator screen; leave electric out if the machines run on workers."
+  ],
+  "targets": [
+    { "item": "Densified Timber Component", "quantity": 400 },
+    { "item": "Microcrystalline Ore Plate", "quantity": 220 }
+  ],
+  "stock": { "Densified Timber Component": 100, "Standard Planks": 500, "Wood Block": 50000, "Mineral Sand": 5000 },
+  "machines": { "Woodworking Bench": 4, "Chimney Kiln": 4 },
+  "electric": true,
+  "powerRate": 1,
+  "incomePerHour": { "Wood Block": 2000, "Mineral Sand": 2000 }
+}

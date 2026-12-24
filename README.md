@@ -19,7 +19,7 @@ This project is a fan-made tracker and calculator. It is not affiliated with or 
 | `tracker/` | Command-line tracker: roster, stock, upgrade and facility records in SQLite, plus the companion briefing, farm scenarios and before/after checks. Manual: [tracker/README.md](tracker/README.md) |
 | `planner/` | Planners for production, layout, sales, staffing and your roster (see [Planners](#planners)), with example inputs |
 | `planner/sources/` | Reference tables of forms, abilities and evolutions (CSV) and Homeland climate notes |
-| `guides/` | Guides: every quest step by step, an encyclopedia of all Aniimo, teams and tier lists, bosses, regions and conditional spawns, daily and endgame checklists, Homeland set-up, all recipes, Farmland and farm staffing |
+| `guides/` | Guides: every quest step by step, an encyclopedia of all Aniimo, teams and tier lists, bosses, regions and conditional spawns, daily and endgame checklists, Homeland set-up and daily running, all recipes, Farmland and farm staffing |
 | `db/` | Aniimo database (`data/*.json`: Aniimo, quests, bosses, teams, regions) crawled from [MetaBot.GG](https://metabot.gg/en/aniimo), the crawler, the guide generator and a search tool |
 | `audits/` | The production catalog (263 recipes) used by the planners |
 
@@ -32,6 +32,7 @@ This project is a fan-made tracker and calculator. It is not affiliated with or 
 | Which crops earn the most at my levels and climate? | `node planner/demand-chain.mjs crops OPTIONS.json` |
 | How many facilities, beds and wells does a target need, and what is the bottleneck? | `node planner/demand-chain.mjs expand INPUT.json` |
 | Where do the beds, climate units and lamps go? | `node planner/farm-layout.mjs planner/farm-layout-example.json --svg map.svg` |
+| What does an RV upgrade still need, and how long will it take? | `node planner/upgrade-materials.mjs planner/upgrade-example.json` |
 | What can I sell without hurting production? | `node planner/sell-advisor.mjs INVENTORY.json` (no raw materials, no ingredients, keeps at least 50) |
 | Which ability, level and family does a facility need? | `node planner/facility-staffing.mjs find audits/2026-12-03/production-data.json "Starfall Hammock"` |
 | What can an Aniimo evolve into, and what can it do? | `node planner/aniimo-evolutions.mjs find Stellarys` |
