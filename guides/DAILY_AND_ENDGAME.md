@@ -13,6 +13,18 @@ Order matters: things that keep running while you're away come first.
 5. Glance at **Curio Corner**; its stock refreshes daily (mostly cosmetics).
 6. At RV 6 or higher, send an Aniimo trip from the Park Board before logging off.
 
+## Daily shops and where to find them
+
+| Who | Where | What |
+| --- | --- | --- |
+| Joff | Outpost teleport west of Nimbus Fields, next to the console (Item Exchange) | 3 Daily Supply Packs; each costs 50 Primegy |
+| Weston, the Mysterious Vendor | Astra. Events (F2) → Mysterious Vendor → Go Now | Changing stock. On 23 December Vein Essence, Primegy Battery, Star Dust and Dewdrop Crystal, 1,168,000 Credits for all of it |
+| Farm event | Homeland, key − → Joyful Daily | Home orders, one Co-op sale, a Park trip, a friend's land |
+| Park trip | Park Board at your RV in the RV Park → Aniimo Outing | Runs for hours, so start it early |
+| Friend's land | Friends list → house icon → walk to a field → F | Loosening soil counts |
+
+Keep 150 Primegy for Joff at the reset if you spend the rest on bosses.
+
 ## Every day, if you have time
 
 | Activity | Rewards | Where |

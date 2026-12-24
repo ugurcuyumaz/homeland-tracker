@@ -22,12 +22,12 @@ What to do, and in what order, if you were building Homeland from the start: RV 
 | 13 | 1,930,000 | 5 h | 2nd Sunlamp |
 | 16 | 4,900,000 | 8 h | Farmland Lv7 (Cranberry, Agave, fast Strawberry) |
 | 18 | 11,600,000 | 10 h | 36 Farmland, 18 Woodland, 9 Mine, Woodland Lv6 (Cocoa, Orange Flower) |
-| 19 | 17,100,000 | 11 h | 3rd Sunlamp |
+| 19 | 17,100,000 | 11 h | 3rd Sunlamp. Needs 400 Densified Timber Component + 220 Microcrystalline Ore Plate, 38 Farmland, 19 Woodland |
 | 21 | 34,300,000 | 13 h | Farmland Lv8 (Sorghum, Premium Potato, fast Agave) |
 | 22 | 52,600,000 | 14 h | 40 Farmland, 4 Wells |
 | 23–25 | 98.8M / 125.8M / 153.0M | 15–17 h | Added in the 10 December update; 44 Farmland, 22 Woodland, 2 Floral Windmills |
 
-Material chain: RV 7–10 Rough Lumber and Coarse-Sifted Ore, RV 11–14 Standard Planks and Sintered Ore Brick, RV 15–18 Laminated Beams and Refined Ore, RV 19–22 Densified Timber and Microcrystalline Ore Plate, RV 23–25 Faux-Wood Frame and Ceramoclast Component. Each tier takes 8 of the tier below (4 after Lv4). That makes the Woodworking Bench (Artisanship) and Chimney Kiln (Fire) the bottleneck of RV upgrades: start making the next RV's materials while the current upgrade runs.
+Material chain: RV 7–10 Rough Lumber and Coarse-Sifted Ore, RV 11–14 Standard Planks and Sintered Ore Brick, RV 15–18 Laminated Beams and Refined Ore, RV 19–22 Densified Timber and Microcrystalline Ore Plate, RV 23–25 Faux-Wood Frame and Ceramoclast Component. Each tier takes 8 of the tier below (4 after Lv4). That makes the Woodworking Bench (Artisanship) and Chimney Kiln (Fire) the bottleneck of RV upgrades: start making the next RV's materials while the current upgrade runs. `node planner/upgrade-materials.mjs` counts what is left from your own stock.
 
 Sources: [metabot.gg Homeland guide](https://metabot.gg/en/aniimo/guides/homeland), [aniimotools Farmland](https://aniimotools.dev/systems/homeland/stations/farmland/).
 

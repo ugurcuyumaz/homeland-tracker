@@ -7,7 +7,7 @@ Community reference. If the live screen disagrees, the live screen wins. Sources
 - **Worker required:** a Fire Aniimo (Lv1) must run the Heat Furnace, an Ice Aniimo (Lv1–2) the Cooling Unit. Without its worker the unit gives no climate. Place the unit and assign its worker first, then plant.
 - **Crop needs:** +1 Baby Ginger, Cherry Blossom, Chestnut · +2 Cocoa, Coconut, Agave, Sugarcane, Palm Bark, Natural Rubber · −1 Strawberry, Rose, Apple, Ginseng · −2 Cranberry, Maple Syrup. Full list: `audits/2026-12-03/production-data.json` → `recipes[].temperature`.
 - **Missing climate:** ±1 short gives 80% speed, ±2 short gives 50% (aniimotools). Aniimoverse says the crop stops with "The temperature is not suitable". Live evidence (16 December): Cocoa without a heater took about 80 min to harvest against a 40 min base, so 50% speed.
-- **Opposite climate:** a cool crop next to a heater does worse than with no unit at all. Keep hot, warm and cold clusters apart.
+- **Opposite climate:** a cool crop next to a heater does worse than with no unit at all. Keep hot, warm and cold clusters apart. Inside both ranges a field gets neither. Heat and light do not cancel: Coconut trees in both grew at normal speed (in game, 23 December).
 - **Sunlamp:** the 9×9 tiles around it, needs a Light worker. Placement limit 1 at RV9, 2 at RV13, 3 at RV19. Lavender, Grapes, Sorghum, Walnut and Orange Flower don't grow without light; Frostpine Needles and Starfruit grow at 80% without it.
 - **10 December:** Agave Syrup now needs Natural Mineral Spring (`planner/catalog-patches.json`). An Aniimo can be locked to a facility; lock your climate and Sunlamp workers.
 
@@ -16,6 +16,8 @@ Community reference. If the live screen disagrees, the live screen wins. Sources
 - Buying L1 costs 21,000. Upgrades: L2 45,000 · L3 120,000 · L4 340,000 · L5 720,000 · L6 1,250,000.
 - Placement limit 3 at RV18.
 - A facility in electric mode must touch a purple tile (generator or Crackle Power Pole). In the catalog, electric time is shorter than worker time (for example Cranberry Chocolate 405 s with a worker, 270 s electric).
+
+- Supply above 100% speeds electric machines up, to 120% at most; below 100% they slow down (in game, 24 December). More: [HOMELAND_OPERATIONS.md](../../guides/HOMELAND_OPERATIONS.md#power).
 
 ## Storage and hauling
 - A Storage Unit lets a Hauling worker carry full facility output to Home storage. No storage, no hauling. Its range is not published. Put storage next to processing facilities and on your walking path.
